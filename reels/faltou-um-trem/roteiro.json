@@ -1,0 +1,199 @@
+{
+ "id": "faltou-um-trem",
+ "titulo": "Faltou um trem em casa?",
+ "marca": "@uaipertim",
+ "perfil_voz": "narracao",
+ "trilha": "animada",
+ "bpm": 120,
+ "legenda": true,
+ "grade": true,
+ "logo_pronta": 0.6,
+ "limites": [
+  25.0,
+  32.0
+ ],
+ "limites_fecho": [
+  3.5,
+  6.5
+ ],
+ "_doc": "Reel 'Faltou um trem em casa?' (Instagram @uaipertim, REEL DE TESTE: só para não seguidores). Recriação do Explica, Sô! #01 (explica-so-01, 22/10) no padrão de 'Cadê meu pedido?' e 'Seu primeiro pedido': o mesmo causo (café passadim, mesa posta, cadê o queijo? preguiça de sair) e a virada (o Glória tem: abre o app, escolhe a padaria, põe o queijo e o pão na sacola, entrega ou retirada, faz o pedido, chegou). Narrado pelo Pertim (rig 2D atual). Pipeline do Explica, Sô! (voz.py, linha.py, audio.py) + a composição Remotion FaltouUmTrem (src/faltou-um-trem/). 'grade': true = todo corte numa batida da trilha animada (120 BPM), no nível padrão (sem trilha_db). Fluxo e textos de tela do app (uaipertim/uaipertim, só leitura): Início → Loja → Produto ('Adicionar') → 'Ver sacola' → Sacola ('Continuar') → Finalizar pedido (Entrega / Retirar na loja, 'Fazer pedido e pagar') → o primeiro status, 'Pedido recebido'. Loja e produtos fictícios (Padaria do Glória).",
+ "_doc_pronuncia": "'UaiPertim' vai para a voz como 'Uai pertím', 'Pertim'/'pertim' como 'pertím' e 'WhatsApp' como 'Uátsap' (só o texto enviado; na tela e na legenda, a grafia oficial).",
+ "pronuncia": {
+  "UaiPertim": "Uai pertím",
+  "Pertim": "pertím",
+  "pertim": "pertím",
+  "WhatsApp": "Uátsap"
+ },
+ "capitulos": [
+  {
+   "rotulo": "CENA 1 · gancho",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 4,
+   "inicio": 0.08,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Faltou um trem em casa?",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "gancho"
+   },
+   "chaves": [
+    "trem"
+   ],
+   "pergunta": true
+  },
+  {
+   "rotulo": "CENA 2 · causo",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 8,
+   "inicio": 0.1,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Café passadim, mesa posta… e cadê o queijo? Sair de casa agora? Uai, que preguiça…",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "causo"
+   },
+   "chaves": [
+    "queijo?",
+    "preguiça…"
+   ]
+  },
+  {
+   "rotulo": "CENA 3 · virada",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 4,
+   "inicio": 0.1,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Mas abre o UaiPertim, que o Glória tem!",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "virada"
+   },
+   "chaves": [
+    "UaiPertim,",
+    "tem!"
+   ]
+  },
+  {
+   "rotulo": "CENA 4 · sacola",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 8,
+   "inicio": 0.1,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Escolhe a padaria, põe o queijo na sacola… e o pão de sal também.",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "sacola"
+   },
+   "chaves": [
+    "padaria,",
+    "queijo",
+    "sacola…",
+    "pão"
+   ]
+  },
+  {
+   "rotulo": "CENA 5 · pedido",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 8,
+   "inicio": 1.0,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Entrega ou retirada, cê escolhe. Aí é só fazer o pedido!",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "pedido"
+   },
+   "chaves": [
+    "Entrega",
+    "retirada,",
+    "pedido!"
+   ]
+  },
+  {
+   "rotulo": "CENA 6 · chegou",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 6,
+   "inicio": 0.1,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Pronto, chegou! Agora sim: café completo.",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "chegou"
+   },
+   "chaves": [
+    "chegou!",
+    "completo."
+   ]
+  },
+  {
+   "rotulo": "FECHO",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 8,
+   "inicio": 0.12,
+   "segura": 0.3,
+   "fala": [
+    {
+     "texto": "Tudo pertim de você. Segue a gente pra saber do lançamento!",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "fecho",
+    "logo": {
+     "em": "Tudo"
+    }
+   },
+   "chaves": [
+    "pertim",
+    "Segue",
+    "lançamento!"
+   ]
+  }
+ ],
+ "_doc_chaves": "'chaves' de cada capítulo: as palavras-chave da legenda gravada (ficam em amarelo/laranja depois de ditas).",
+ "_doc_pergunta": "'pergunta': true só na fala 1: 'Faltou um trem em casa?' é pergunta de sim/não (o gancho); o F0 sobe ≥ +8 st da palavra anterior ('em') até o pico na última palavra ('casa', a tônica CA), a regra das tomadas (o qa.py confere)."
+}

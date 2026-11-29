@@ -1,0 +1,116 @@
+{
+ "_doc": "Layout do Reel 'Faltou um trem em casa?' (1080×1920, 30 fps). Lido pela composição (src/faltou-um-trem/), por scripts/preparar.py e pelo qa.py. Caixas [x0, y0, x1, y1]. O celular, a legenda (pop), a nota e o fecho são os do 'Seu primeiro pedido'. A mesa do café (toalha xadrez, garrafa, xícara, tábua do queijo, cesta do pão) fica em x 110–930, acima da legenda (y ≤ 1310) e fora da coluna de botões do Instagram (x ≥ 940, y 1060–1560). Telas do app em px de 1170 de largura (a Início é a Main.png do app; Loja, Produto, Sacola e Finalizar pedido da Padaria do Glória são recriadas no estilo do app, com os textos dele).",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "botoes": [
+  940,
+  1060,
+  1080,
+  1560
+ ],
+ "legenda_pop": {
+  "cx": 508,
+  "top": 1400,
+  "size": 72,
+  "linha": 88,
+  "size2": 60,
+  "linha2": 66,
+  "maxW": 796,
+  "x0": 110,
+  "x1": 906,
+  "_doc": "a legenda nova (a da Coisa de mineiro #03): uma linha na letra grande; se não couber, duas na menor; sempre em x 110–906"
+ },
+ "nota": {
+  "texto": "Lojas e valores ilustrativos",
+  "cx": 508,
+  "y": 1584,
+  "size": 24
+ },
+ "celular": {
+  "x": 245,
+  "y": 310,
+  "w": 690,
+  "h": 1440,
+  "bezel": 0.042
+ },
+ "titulo": {
+  "y": 250,
+  "size": 96
+ },
+ "mesa": {
+  "x0": 110,
+  "x1": 930,
+  "topo": 1120,
+  "base": 1300,
+  "garrafa": 175,
+  "xicara": 300,
+  "tabua": 650,
+  "cesta": 835
+ },
+ "pertim": {
+  "mesa": {
+   "cx": 500,
+   "base": 1250,
+   "altura": 540
+  },
+  "canto": {
+   "cx": 180,
+   "base": 1318,
+   "altura": 300
+  },
+  "fecho": {
+   "cx": 250,
+   "base": 1318,
+   "altura": 400
+  }
+ },
+ "telas": {
+  "Main": {
+   "h": 4140,
+   "rola": 1580,
+   "fixo": {
+    "faixa": [
+     4033,
+     4140
+    ]
+   },
+   "padaria": {
+    "linha": [
+     40,
+     3240,
+     1130,
+     3475
+    ],
+    "nome": [
+     262,
+     3262,
+     760,
+     3338
+    ],
+    "sub": [
+     262,
+     3340,
+     760,
+     3392
+    ]
+   }
+  },
+  "_doc_telas": "Main.png: a linha 'Mineirinho · Padaria' (y 3240–3475) vira 'Padaria do Glória · Padaria' (só o nome e a linha de baixo são repintados, no fundo #FAF8F5 da tela). As outras telas são desenhadas na composição (1170 de largura)."
+ },
+ "fecho": {
+  "logo": {
+   "cx": 610,
+   "cy": 470,
+   "d": 290
+  },
+  "frase": {
+   "cy": 700,
+   "size": 58
+  },
+  "cta": {
+   "cx": 610,
+   "cy": 870
+  }
+ }
+}
