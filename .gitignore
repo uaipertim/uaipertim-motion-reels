@@ -3,6 +3,7 @@ out/*
 !out/.gitkeep
 !out/*.mp4
 !out/story-conheca/
+!out/stories/
 !out/dicionario/
 out/dicionario/*.png
 !out/cortes/

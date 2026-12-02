@@ -82,7 +82,7 @@ const Poste: React.FC<{ x: number; y: number; h: number; luz: number }> = ({ x, 
     <path d="M14 30 H46 L40 12 H20 Z" fill="#4A3E38" /><circle cx="30" cy="28" r="9" fill="#FFE48A" />
   </svg>
 );
-const Pracinha: React.FC<{ f: number; D: number; base: number; escala?: number }> = ({ f, D, base, escala = 1 }) => {
+export const Pracinha: React.FC<{ f: number; D: number; base: number; escala?: number }> = ({ f, D, base, escala = 1 }) => {
   const sw = 3 * onda(f, D, 2);
   return (
     <>

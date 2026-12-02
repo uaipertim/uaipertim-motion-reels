@@ -55,6 +55,7 @@ import { SE, SejaEntregador } from "./seja-entregador/SejaEntregador";
 import { CMP, CadeMeuPedido } from "./cade-meu-pedido/CadeMeuPedido";
 import { SPP, SeuPrimeiroPedido } from "./seu-primeiro-pedido/SeuPrimeiroPedido";
 import { FUT, FaltouUmTrem, jakartaReady } from "./faltou-um-trem/FaltouUmTrem";
+import { STORY, StoriesGloria } from "./stories/StoriesGloria";
 import { QUIZ, QuizMineiro, QuizProps, duracaoLamina, medeQuiz } from "./quiz/QuizMineiro";
 import quiz01 from "../carrosseis/quiz/01-voce-e-mineiro-raiz.json";
 import facim02 from "../carrosseis/facim/02-como-vai-funcionar.json";
@@ -277,6 +278,9 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CadeMeuPedido" component={CadeMeuPedido} durationInFrames={CMP.duracao} fps={CMP.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; return {}; }} />
     <Composition id="SeuPrimeiroPedido" component={SeuPrimeiroPedido} durationInFrames={SPP.duracao} fps={SPP.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; return {}; }} />
     <Composition id="FaltouUmTrem" component={FaltouUmTrem} durationInFrames={FUT.duracao} fps={FUT.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; await jakartaReady; return {}; }} />
+    <Composition id="StoryGloria-1" component={StoriesGloria} durationInFrames={STORY.quadros} fps={STORY.fps} width={STORY.width} height={STORY.height} defaultProps={{ n: 1 as const }} calculateMetadata={async () => { await fontsReady; return {}; }} />
+    <Composition id="StoryGloria-2" component={StoriesGloria} durationInFrames={STORY.quadros} fps={STORY.fps} width={STORY.width} height={STORY.height} defaultProps={{ n: 2 as const }} calculateMetadata={async () => { await fontsReady; return {}; }} />
+    <Composition id="StoryGloria-3" component={StoriesGloria} durationInFrames={STORY.quadros} fps={STORY.fps} width={STORY.width} height={STORY.height} defaultProps={{ n: 3 as const }} calculateMetadata={async () => { await fontsReady; return {}; }} />
     {/* Carrossel animado #02 "Como chega o seu pedido?" (1080×1350, uma lâmina por render: --props={"lamina": 0..6}); scripts/quiz.mjs com o caminho do JSON */}
     <Composition id="ComoChega" component={ComoChega} durationInFrames={180} fps={COMO_CHEGA.fps} width={COMO_CHEGA.width} height={COMO_CHEGA.height}
       defaultProps={{ ...(comoChega02 as unknown as ComoChegaProps), lamina: 0 }}

@@ -1,0 +1,43 @@
+QA · Stories "O Glória pertim" · out/stories/01-o-gloria-pertim/
+
+STORY 1
+OK     story-1.mp4: h264 yuv420p 1080×1920, 30 fps
+OK     duração 7.00 s (6–8 s)
+OK     sem áudio (como os carrosséis animados; o Story se explica no mudo)
+OK     textos dentro da área segura (y 250–1580) em todos os quadros: y 292–1556
+OK     loop sem salto: o quadro D (7 s) é igual ao quadro 0 (diferença máxima 2/255)
+OK     no MP4, o último quadro fica a um passo do primeiro (0.30% dos pixels mudam > 24 níveis)
+OK     leitura (OCR): 18/19 palavras do texto lidas no quadro de reserva (não lidas: @uaipertim)
+OK     nenhuma opção de enquete nem a caixinha desenhadas na tela
+
+STORY 2
+OK     story-2.mp4: h264 yuv420p 1080×1920, 30 fps
+OK     duração 7.00 s (6–8 s)
+OK     sem áudio (como os carrosséis animados; o Story se explica no mudo)
+OK     textos dentro da área segura (y 250–1580) em todos os quadros: y 274–766
+OK     área do sticker livre em todos os 70 quadros medidos: x 140–940, y 900–1420 (800×520 px)
+       folga acima da área (quadro 0): 6 px
+OK     loop sem salto: o quadro D (7 s) é igual ao quadro 0 (diferença máxima 2/255)
+OK     no MP4, o último quadro fica a um passo do primeiro (0.09% dos pixels mudam > 24 níveis)
+OK     leitura (OCR): 13/13 palavras do texto lidas no quadro de reserva
+OK     nenhuma opção de enquete nem a caixinha desenhadas na tela
+
+STORY 3
+OK     story-3.mp4: h264 yuv420p 1080×1920, 30 fps
+OK     duração 7.00 s (6–8 s)
+OK     sem áudio (como os carrosséis animados; o Story se explica no mudo)
+OK     textos dentro da área segura (y 250–1580) em todos os quadros: y 286–944
+OK     área do sticker livre em todos os 70 quadros medidos: x 140–940, y 950–1370 (800×420 px)
+       folga acima da área (quadro 0): 12 px
+OK     loop sem salto: o quadro D (7 s) é igual ao quadro 0 (diferença máxima 2/255)
+OK     no MP4, o último quadro fica a um passo do primeiro (0.27% dos pixels mudam > 24 níveis)
+OK     leitura (OCR): 14/14 palavras do texto lidas no quadro de reserva
+OK     nenhuma opção de enquete nem a caixinha desenhadas na tela
+
+REGRAS (o código e as instruções)
+OK     "o Glória" sempre no masculino
+OK     sem data de lançamento e sem número de lojas
+OK     WhatsApp só como opção da enquete (grafia oficial), nunca como suporte
+OK     instruções com os textos exatos das opções e da caixinha
+
+RESULTADO: aprovado
