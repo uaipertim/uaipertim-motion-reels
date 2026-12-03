@@ -7,6 +7,86 @@
  "modelo": "eleven_v4",
  "tomadas": [
   {
+   "tomada": "A",
+   "arquivo": "A-manual.mp3",
+   "seed": 0,
+   "texto_api": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!",
+   "conferencia": "ok",
+   "ritmo_letras_s": 13.1,
+   "maior_pausa_s": 0.31,
+   "sobra_no_fim_s": 0.17,
+   "fala_s": 4.9,
+   "pergunta_wh": {
+    "palavra": "qual",
+    "de_s": 0.781,
+    "ate_s": 1.081,
+    "pico_hz": 329,
+    "t_pico_s": 0.141,
+    "pico_na_interrogativa": false,
+    "interrogativa_vs_resto_st": 13.6
+   }
+  },
+  {
+   "tomada": "B",
+   "arquivo": "B-manual.mp3",
+   "seed": 0,
+   "texto_api": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!",
+   "conferencia": "ok",
+   "ritmo_letras_s": 13.8,
+   "maior_pausa_s": 0.3,
+   "sobra_no_fim_s": 0.14,
+   "fala_s": 4.63,
+   "pergunta_wh": {
+    "palavra": "qual",
+    "de_s": 0.751,
+    "ate_s": 1.011,
+    "pico_hz": 300,
+    "t_pico_s": 0.131,
+    "pico_na_interrogativa": false,
+    "interrogativa_vs_resto_st": 8.0
+   }
+  },
+  {
+   "tomada": "C",
+   "arquivo": "C-manual.mp3",
+   "seed": 0,
+   "texto_api": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!",
+   "conferencia": "ok",
+   "ritmo_letras_s": 14.0,
+   "maior_pausa_s": 0.3,
+   "sobra_no_fim_s": 0.19,
+   "fala_s": 4.56,
+   "pergunta_wh": {
+    "palavra": "qual",
+    "de_s": 0.775,
+    "ate_s": 1.015,
+    "pico_hz": 342,
+    "t_pico_s": 0.985,
+    "pico_na_interrogativa": true,
+    "interrogativa_vs_resto_st": 13.8
+   }
+  },
+  {
+   "tomada": "D",
+   "arquivo": "D-manual.mp3",
+   "seed": 0,
+   "texto_api": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!",
+   "conferencia": "ok",
+   "ritmo_letras_s": 13.0,
+   "maior_pausa_s": 0.31,
+   "sobra_no_fim_s": 0.23,
+   "fala_s": 4.92,
+   "pergunta_wh": {
+    "palavra": "qual",
+    "de_s": 0.845,
+    "ate_s": 1.185,
+    "pico_hz": 342,
+    "t_pico_s": 1.115,
+    "pico_na_interrogativa": true,
+    "interrogativa_vs_resto_st": 14.6
+   }
+  },
+  {
    "tomada": "W",
    "arquivo": "W-manual.mp3",
    "seed": 0,

@@ -7,6 +7,349 @@
  "modelo": "eleven_v4",
  "tomadas": [
   {
+   "tomada": "A",
+   "arquivo": "A-manual.mp3",
+   "seed": 0,
+   "texto_api": "O que ocês querem encontrar no Uai pertím?",
+   "conferencia": "ok",
+   "ritmo_letras_s": 14.6,
+   "maior_pausa_s": 0.0,
+   "sobra_no_fim_s": 0.18,
+   "fala_s": 2.33,
+   "pergunta": {
+    "subida_tonica": {
+     "palavra_antes": "Uai",
+     "f0_antes_hz": 117,
+     "pico_hz": 123,
+     "t_pico_s": 1.996,
+     "st": 0.9
+    },
+    "ultima_vogal": {
+     "f0_inicio_hz": 107,
+     "f0_fim_hz": 100,
+     "st": -1.1,
+     "quadros_com_voz": 6
+    },
+    "palavra": "pertím?",
+    "de_s": 1.916,
+    "ate_s": 2.485,
+    "f0_inicio_hz": 113,
+    "f0_min_hz": 82,
+    "t_min_s": 2.366,
+    "f0_fim_hz": 104,
+    "subida_st": 4.3,
+    "fim_vs_inicio_st": -1.4,
+    "sobe": false,
+    "contorno_hz": [
+     0,
+     0,
+     0,
+     123,
+     118,
+     112,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     112,
+     102,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "pertim": [
+    {
+     "grafia": "Uai pertím",
+     "F1_PER_max_hz": 2568,
+     "E_aberto": true,
+     "vogal_PER": {
+      "dur": 0.082,
+      "f0": 111
+     },
+     "vogal_TIM": {
+      "dur": 0.081,
+      "f0": 111
+     },
+     "forca": "PER",
+     "F2_meio": 2269,
+     "F2_fim": 2282,
+     "fim": "in? (F2 alto)"
+    }
+   ]
+  },
+  {
+   "tomada": "B",
+   "arquivo": "B-manual.mp3",
+   "seed": 0,
+   "texto_api": "O que ocês querem encontrar no Uai pertím?",
+   "conferencia": "ok",
+   "ritmo_letras_s": 14.0,
+   "maior_pausa_s": 0.0,
+   "sobra_no_fim_s": 0.27,
+   "fala_s": 2.43,
+   "pergunta": {
+    "subida_tonica": {
+     "palavra_antes": "Uai",
+     "f0_antes_hz": 124,
+     "pico_hz": 162,
+     "t_pico_s": 2.069,
+     "st": 4.5
+    },
+    "ultima_vogal": {
+     "f0_inicio_hz": 110,
+     "f0_fim_hz": 101,
+     "st": -1.4,
+     "quadros_com_voz": 8
+    },
+    "palavra": "pertím?",
+    "de_s": 1.989,
+    "ate_s": 2.58,
+    "f0_inicio_hz": 146,
+    "f0_min_hz": 78,
+    "t_min_s": 2.459,
+    "f0_fim_hz": 108,
+    "subida_st": 5.5,
+    "fim_vs_inicio_st": -5.2,
+    "sobe": false,
+    "contorno_hz": [
+     0,
+     0,
+     0,
+     162,
+     153,
+     148,
+     138,
+     127,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     123,
+     116,
+     106,
+     96,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "pertim": [
+    {
+     "grafia": "Uai pertím",
+     "F1_PER_max_hz": 2303,
+     "E_aberto": true,
+     "vogal_PER": {
+      "dur": 0.084,
+      "f0": 141
+     },
+     "vogal_TIM": {
+      "dur": 0.085,
+      "f0": 117
+     },
+     "forca": "TIM",
+     "F2_meio": 2564,
+     "F2_fim": 2369,
+     "fim": "in? (F2 alto)"
+    }
+   ]
+  },
+  {
+   "tomada": "C",
+   "arquivo": "C-manual.mp3",
+   "seed": 0,
+   "texto_api": "O que ocês querem encontrar no Uai pertím?",
+   "conferencia": "ok",
+   "ritmo_letras_s": 13.9,
+   "maior_pausa_s": 0.0,
+   "sobra_no_fim_s": 0.25,
+   "fala_s": 2.45,
+   "pergunta": {
+    "subida_tonica": {
+     "palavra_antes": "Uai",
+     "f0_antes_hz": 129,
+     "pico_hz": 154,
+     "t_pico_s": 2.074,
+     "st": 3.1
+    },
+    "ultima_vogal": {
+     "f0_inicio_hz": 117,
+     "f0_fim_hz": 92,
+     "st": -4.1,
+     "quadros_com_voz": 8
+    },
+    "palavra": "pertím?",
+    "de_s": 1.984,
+    "ate_s": 2.607,
+    "f0_inicio_hz": 140,
+    "f0_min_hz": 80,
+    "t_min_s": 2.474,
+    "f0_fim_hz": 112,
+    "subida_st": 5.7,
+    "fim_vs_inicio_st": -4.0,
+    "sobe": false,
+    "contorno_hz": [
+     0,
+     0,
+     0,
+     0,
+     147,
+     140,
+     133,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     125,
+     115,
+     104,
+     0,
+     81,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "pertim": [
+    {
+     "grafia": "Uai pertím",
+     "F1_PER_max_hz": 2376,
+     "E_aberto": true,
+     "vogal_PER": {
+      "dur": 0.089,
+      "f0": 138
+     },
+     "vogal_TIM": {
+      "dur": 0.089,
+      "f0": 119
+     },
+     "forca": "PER",
+     "F2_meio": 2477,
+     "F2_fim": 1940,
+     "fim": "im (F2 cai)"
+    }
+   ]
+  },
+  {
+   "tomada": "D",
+   "arquivo": "D-manual.mp3",
+   "seed": 0,
+   "texto_api": "O que ocês querem encontrar no Uai pertím?",
+   "conferencia": "ok",
+   "ritmo_letras_s": 14.7,
+   "maior_pausa_s": 0.0,
+   "sobra_no_fim_s": 0.17,
+   "fala_s": 2.31,
+   "pergunta": {
+    "subida_tonica": {
+     "palavra_antes": "Uai",
+     "f0_antes_hz": 115,
+     "pico_hz": 125,
+     "t_pico_s": 2.281,
+     "st": 1.4
+    },
+    "ultima_vogal": {
+     "f0_inicio_hz": 114,
+     "f0_fim_hz": 114,
+     "st": 0.0,
+     "quadros_com_voz": 6
+    },
+    "palavra": "pertím?",
+    "de_s": 1.941,
+    "ate_s": 2.49,
+    "f0_inicio_hz": 110,
+    "f0_min_hz": 100,
+    "t_min_s": 2.091,
+    "f0_fim_hz": 114,
+    "subida_st": 2.2,
+    "fim_vs_inicio_st": 0.5,
+    "sobe": false,
+    "contorno_hz": [
+     0,
+     0,
+     0,
+     0,
+     112,
+     110,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     125,
+     116,
+     106,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "pertim": [
+    {
+     "grafia": "Uai pertím",
+     "F1_PER_max_hz": 2117,
+     "E_aberto": true,
+     "vogal_PER": {
+      "dur": 0.079,
+      "f0": 111
+     },
+     "vogal_TIM": {
+      "dur": 0.078,
+      "f0": 113
+     },
+     "forca": "PER",
+     "F2_meio": 2295,
+     "F2_fim": 1746,
+     "fim": "im (F2 cai)"
+    }
+   ]
+  },
+  {
    "tomada": "W",
    "arquivo": "W-manual.mp3",
    "seed": 0,

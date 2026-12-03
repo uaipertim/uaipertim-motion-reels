@@ -3,6 +3,7 @@
 VOZ GERADA À MÃO (site do ElevenLabs) → as tomadas do pipeline, com o tempo de cada palavra por ALINHAMENTO FORÇADO LOCAL.
 
     python3 scripts/alinha_voz_manual.py <id> [--letra W]
+    python3 scripts/alinha_voz_manual.py <id> --cap 0 --arquivo reels/<id>/voz-manual/tomadas/cap-00-a.mp3 --letra A   (uma tomada avulsa)
 
 Lê reels/<id>/voz-manual/cap-NN.mp3 (um arquivo por capítulo do roteiro, o texto igual ao do roteiro) e grava cada um como
 uma tomada em reels/<id>/tomadas/cap-NN/<L>-manual.{wav,mp3,json}, no mesmo formato das tomadas da API (o .json com o
@@ -33,6 +34,9 @@ from scipy.io import wavfile
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EP = sys.argv[1]
 LETRA = sys.argv[sys.argv.index('--letra') + 1] if '--letra' in sys.argv else 'W'
+# uma tomada avulsa: --arquivo <mp3> --cap N (com --letra A/B/…): grava só tomadas/cap-NN/<L>-manual.*
+ARQ = sys.argv[sys.argv.index('--arquivo') + 1] if '--arquivo' in sys.argv else None
+SO_CAP = int(sys.argv[sys.argv.index('--cap') + 1]) if '--cap' in sys.argv else None
 sys.argv = ['voz.py', EP]
 sys.path.insert(0, os.path.join(REPO, 'reels', 'explica-so', 'scripts'))
 import voz  # noqa: E402
@@ -121,8 +125,10 @@ def caracteres(texto_api, ws):
 
 caps = voz.SCRIPT['capitulos']
 for n, c in enumerate(caps):
+    if SO_CAP is not None and n != SO_CAP:
+        continue
     key = f'{n:02d}'
-    mp3 = os.path.join(REPO, 'reels', EP, 'voz-manual', f'cap-{key}.mp3')
+    mp3 = os.path.abspath(ARQ) if ARQ else os.path.join(REPO, 'reels', EP, 'voz-manual', f'cap-{key}.mp3')
     texto = voz.texto_cap(c)
     api = voz.pron(c, texto)
     x = decodifica(mp3)
@@ -141,7 +147,7 @@ for n, c in enumerate(caps):
     wavfile.write(base + '.wav', SR, x)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', mp3, '-c', 'copy', base + '.mp3'], check=True)
     J = {'letra': LETRA, 'cap': n, 'texto': texto, 'texto_api': api, 'seed': 0, 'perfil': voz.PERFIL, 'modelo': voz.MODEL,
-         'origem': f'gerada à mão no site do ElevenLabs (Victor Pinho, Eleven v4, estabilidade 0,50, semelhança 0,75, MP3 44,1 kHz 128 kbps): reels/{EP}/voz-manual/cap-{key}.mp3',
+         'origem': f'gerada à mão no site do ElevenLabs (Victor Pinho, Eleven v4, MP3 44,1 kHz 128 kbps): {os.path.relpath(mp3, REPO)}',
          'contexto': None, 'formato': 'mp3_44100_128 (site)', 'sha1_audio': hashlib.sha1(x.tobytes()).hexdigest(), 'quando': time.strftime('%Y-%m-%d %H:%M'),
          'alinhamento': {**al, 'metodo': 'forçado local: eSpeak NG pt-br + DTW de MFCC (scripts/alinha_voz_manual.py)',
                          'conferencia': {'palavras_curtas': curtas, 'pausas_da_pontuacao_db': pausas, 'voz_s': [round(a, 3), round(b, 3)]}}}
