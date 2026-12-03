@@ -1,7 +1,7 @@
 {
- "duracao": 25.0,
+ "duracao": 24.0,
  "fps": 30,
- "quadros": 750,
+ "quadros": 720,
  "batida": 0.5,
  "bpm": 120.0,
  "cenas": [
@@ -11,7 +11,7 @@
    "t0": 0.0,
    "t1": 3.0,
    "voz_t0": 0.08,
-   "voz_t1": 2.719,
+   "voz_t1": 2.444,
    "texto": "O que ocês querem encontrar no UaiPertim?"
   },
   {
@@ -20,7 +20,7 @@
    "t0": 3.0,
    "t1": 6.5,
    "voz_t0": 3.1,
-   "voz_t1": 6.053,
+   "voz_t1": 5.958,
    "texto": "Perguntamos nos Stories, e ocês responderam!"
   },
   {
@@ -29,7 +29,7 @@
    "t0": 6.5,
    "t1": 10.5,
    "voz_t0": 6.6,
-   "voz_t1": 10.286,
+   "voz_t1": 10.229,
    "texto": "Teve quem pediu hamburgueria, daquelas de encher a boca!"
   },
   {
@@ -38,72 +38,72 @@
    "t0": 10.5,
    "t1": 13.5,
    "voz_t0": 10.6,
-   "voz_t1": 12.809,
+   "voz_t1": 13.096,
    "texto": "Pizzaria, com o queijo esticando…"
   },
   {
    "n": 4,
    "tipo": "farmacia",
    "t0": 13.5,
-   "t1": 17.0,
+   "t1": 16.5,
    "voz_t0": 13.6,
-   "voz_t1": 16.684,
+   "voz_t1": 16.215,
    "texto": "E farmácia também, pra quando a gente precisar."
   },
   {
    "n": 5,
    "tipo": "fecho",
-   "t0": 17.0,
-   "t1": 25.0,
-   "voz_t0": 17.12,
-   "voz_t1": 22.561,
+   "t0": 16.5,
+   "t1": 24.0,
+   "voz_t0": 16.62,
+   "voz_t1": 21.13,
    "texto": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!"
   }
  ],
  "eventos": {
   "abertura": {
    "chuva": 0.15,
-   "app": 2.016
+   "app": 1.61
   },
   "ponte": {
-   "selo": 4.13,
-   "pilha": 5.237
+   "selo": 4.0,
+   "pilha": 5.34
   },
   "hamburgueria": {
    "balao": 6.6,
-   "item": 7.589,
-   "boca": 9.41
+   "item": 7.29,
+   "boca": 9.04
   },
   "pizzaria": {
    "balao": 10.55,
    "item": 10.57,
-   "estica": 11.677
+   "estica": 11.91
   },
   "farmacia": {
    "balao": 13.55,
-   "item": 13.671,
-   "sacola": 16.083
+   "item": 13.79,
+   "sacola": 15.7
   },
   "fecho": {
-   "icones": 17.667,
-   "vaga": 20.479,
+   "icones": 17.27,
+   "vaga": 19.39,
    "logo": {
-    "entra": 20.894,
-    "parada": 21.494
+    "entra": 19.76,
+    "parada": 20.36
    },
-   "embreve": 21.244,
-   "cta": 21.114,
-   "pisca": 22.861
+   "embreve": 20.11,
+   "cta": 19.98,
+   "pisca": 21.43
   }
  },
  "piscadas": [
-  1.0,
-  4.479,
-  6.529,
-  9.379,
-  12.892,
-  16.798,
-  20.818
+  1.933,
+  5.212,
+  9.096,
+  12.379,
+  14.825,
+  18.932,
+  22.285
  ],
  "piscada_dur": 0.16
 }

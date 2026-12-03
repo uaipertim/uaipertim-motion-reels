@@ -104,7 +104,7 @@ const Sacolinha: React.FC<{ s: number }> = ({ s }) => (
   </svg>
 );
 // o cartão de ícone do fecho (e da pilha das respostas)
-const Cartao: React.FC<{ s: number; children: React.ReactNode; tracejado?: boolean }> = ({ s, children, tracejado }) => (
+const Ficha: React.FC<{ s: number; children: React.ReactNode; tracejado?: boolean }> = ({ s, children, tracejado }) => (
   <div style={{ width: s, height: s, borderRadius: s * 0.24, background: tracejado ? "rgba(255,255,255,0.6)" : "#fff", border: tracejado ? `6px dashed ${C.coral}` : "6px solid #EADBC6",
     boxShadow: tracejado ? undefined : "0 9px 0 #E2CDB2", display: "flex", alignItems: "center", justifyContent: "center", boxSizing: "border-box" }}>{children}</div>
 );
@@ -149,8 +149,8 @@ const Abertura: React.FC<{ t: number; quadro: number }> = ({ t, quadro }) => {
   for (let i = 0; i < 9; i++) {
     const t0 = EV.abertura.chuva + i * 0.32, u = (t - t0) / 1.7;
     if (u <= 0 || u >= 1) continue;
-    const r = RESP[i % 3], x = [760, 690, 740, 700, 770, 720, 680, 750, 710][i];
-    chuva.push(<div key={i} style={abs(x - 40, 520 + 820 * u, { transform: `rotate(${(i % 2 ? 1 : -1) * (6 + 6 * u)}deg) scale(${Math.min(1, u * 6)})`, opacity: Math.min(1, (1 - u) * 5) })}><Resposta e={r.e} txt={r.t} s={36} /></div>);
+    const r = RESP[i % 3], x = [640, 625, 655, 630, 650, 625, 655, 635, 645][i];
+    chuva.push(<div key={i} style={abs(x - 40, 520 + 820 * u, { transform: `rotate(${(i % 2 ? 1 : -1) * (6 + 6 * u)}deg) scale(${Math.min(1, u * 6)})`, opacity: Math.min(1, (1 - u) * 5) })}><Resposta e={r.e} txt={r.t} s={28} /></div>);
   }
   return (
     <div style={abs(0, 0, { width: 1080, height: 1920, opacity: 1 - sai })}>
@@ -282,13 +282,13 @@ const Fecho: React.FC<{ t: number; quadro: number }> = ({ t, quadro }) => {
   if (ki > 0.01) out.push(<div key="sv" style={abs(0, ic.y - 56, { width: 1080, textAlign: "center", fontFamily: FONT, fontWeight: W.extraBold, fontSize: 32, color: C.tinta, opacity: 0.7 * Math.min(1, ki) })}>Sugestões de vocês</div>);
   itens.forEach((it, i) => {
     const k = mola(t, E.icones + 0.1 * i, 0.35, 2);
-    if (k > 0.01) out.push(<div key={`i${i}`} style={abs(x0 + i * (ic.s + ic.gap), ic.y + 6 * Math.sin(t * 2.4 + i), { transform: `scale(${k})` })}><Cartao s={ic.s}>{it}</Cartao></div>);
+    if (k > 0.01) out.push(<div key={`i${i}`} style={abs(x0 + i * (ic.s + ic.gap), ic.y + 6 * Math.sin(t * 2.4 + i), { transform: `scale(${k})` })}><Ficha s={ic.s}>{it}</Ficha></div>);
   });
   const kv = mola(t, E.vaga, 0.35, 2.4);
   if (kv > 0.01) {
     const pul = 1 + 0.12 * Math.max(0, Math.sin(t * 7));
-    out.push(<div key="v" style={abs(x0 + 3 * (ic.s + ic.gap), ic.y, { transform: `scale(${kv})` })}><Cartao s={ic.s} tracejado>
-      <span style={{ fontFamily: FONT, fontWeight: W.black, fontSize: 100, color: C.coral, transform: `scale(${pul})`, display: "inline-block", lineHeight: 1 }}>?</span></Cartao></div>);
+    out.push(<div key="v" style={abs(x0 + 3 * (ic.s + ic.gap), ic.y, { transform: `scale(${kv})` })}><Ficha s={ic.s} tracejado>
+      <span style={{ fontFamily: FONT, fontWeight: W.black, fontSize: 100, color: C.coral, transform: `scale(${pul})`, display: "inline-block", lineHeight: 1 }}>?</span></Ficha></div>);
   }
   const eLogo = interpolate(t, [E.logo.entra, E.logo.parada], [0, 1], clamp);
   const kLogo = eLogo >= 1 ? 1 : outBack(eLogo / 0.85, 1.9);
@@ -298,7 +298,7 @@ const Fecho: React.FC<{ t: number; quadro: number }> = ({ t, quadro }) => {
     out.push(<div key="h" style={abs(0, F.arroba.y, { width: 1080, textAlign: "center", fontFamily: FONT, fontWeight: W.black, fontSize: 50, color: C.coral, letterSpacing: -1, opacity: Math.min(1, eLogo * 3) })}>@uaipertim</div>);
   }
   const eb = mola(t, E.embreve, 0.32, 2);
-  if (eb > 0.01) out.push(<div key="eb" style={abs(0, F.embreve.y, { width: 1080, textAlign: "center", fontFamily: FONT, fontWeight: W.black, fontSize: 40, color: C.tinta, letterSpacing: -0.5, wordSpacing: 3,
+  if (eb > 0.01) out.push(<div key="eb" style={abs(0, F.embreve.y, { width: 1080, textAlign: "center", fontFamily: FONT, fontWeight: W.black, fontSize: 35, color: C.tinta, letterSpacing: -0.5, wordSpacing: 3,
     transform: `scale(${eb})`, opacity: Math.min(1, eb * 3), whiteSpace: "nowrap" })}>Em breve em <span style={{ color: C.coral }}>São João Batista do Glória</span></div>);
   const ct = mola(t, E.cta, 0.35, 2.2);
   if (ct > 0.01) out.push(<div key="cta" style={abs(0, F.cta.y, { width: 1080, display: "flex", justifyContent: "center", paddingLeft: 60, boxSizing: "border-box", transform: `scale(${ct})` })}><Pilula s={38}>Conta nos comentários 👇</Pilula></div>);

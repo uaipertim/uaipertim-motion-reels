@@ -1,0 +1,30 @@
+{
+ "episodio": "o-que-voces-querem",
+ "cap": 5,
+ "texto": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!",
+ "voz": "Victor Pinho",
+ "perfil": "narracao",
+ "modelo": "eleven_v4",
+ "tomadas": [
+  {
+   "tomada": "W",
+   "arquivo": "W-manual.mp3",
+   "seed": 0,
+   "texto_api": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!",
+   "conferencia": "ok",
+   "ritmo_letras_s": 14.2,
+   "maior_pausa_s": 0.3,
+   "sobra_no_fim_s": 0.18,
+   "fala_s": 4.51,
+   "pergunta_wh": {
+    "palavra": "qual",
+    "de_s": 0.743,
+    "ate_s": 1.003,
+    "pico_hz": 329,
+    "t_pico_s": 0.973,
+    "pico_na_interrogativa": true,
+    "interrogativa_vs_resto_st": 12.9
+   }
+  }
+ ]
+}

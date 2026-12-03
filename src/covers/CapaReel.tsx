@@ -23,6 +23,7 @@ export type CapaReelProps = {
   layout?: { titulo: Wrapped; fonte: string };
   aviso?: string;   // um aviso discreto embaixo (ex.: "Lojas e valores ilustrativos", nas capas com telas do app)
   semFundo?: boolean;   // só para o QA: sem o fundo (creme, raios e halo), para medir onde está o conteúdo
+  tamanhoMax?: number;   // o maior tamanho do título (px): para o título caber com folga na faixa segura
   margem?: number;  // a margem lateral do título e dos brilhos (padrão 110; 135 = a regra das capas que valem na grade E na aba Reels)
 };
 type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro" | "pediram";
@@ -36,7 +37,8 @@ const TITULO = { cy: 1330, maxH: 470, maxW: 820, sizes: [170, 156, 144, 132, 120
 export const measureCapaReel = (c: CapaReelProps) => {
   const lines = c.titulo.map((l) => l.replace(/\*/g, ""));
   const maxW = c.margem ? 1080 - 2 * c.margem : TITULO.maxW;
-  const size = TITULO.sizes.find((z) => lines.length * z * 1.12 <= TITULO.maxH && lines.every((l) => fitWrap(l, W.black, maxW, [z], 1).ok)) ?? TITULO.sizes[TITULO.sizes.length - 1];
+  // tamanhoMax: um teto para o título (a medição pode sair mais estreita que o render; a capa fica com folga na faixa segura)
+  const size = [...TITULO.sizes, 78, 76, 72].filter((z) => z <= (c.tamanhoMax ?? TITULO.sizes[0]) && (c.tamanhoMax || z >= 84)).find((z) => lines.length * z * 1.12 <= TITULO.maxH && lines.every((l) => fitWrap(l, W.black, maxW, [z], 1).ok)) ?? Math.min(TITULO.sizes[TITULO.sizes.length - 1], c.tamanhoMax ?? 999);
   return { titulo: { size, lines, ok: true }, fonte: c.titulo.join(" ") };
 };
 

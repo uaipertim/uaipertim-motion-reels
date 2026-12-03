@@ -1,0 +1,96 @@
+{
+ "episodio": "o-que-voces-querem",
+ "cap": 0,
+ "texto": "O que ocês querem encontrar no UaiPertim?",
+ "voz": "Victor Pinho",
+ "perfil": "narracao",
+ "modelo": "eleven_v4",
+ "tomadas": [
+  {
+   "tomada": "W",
+   "arquivo": "W-manual.mp3",
+   "seed": 0,
+   "texto_api": "O que ocês querem encontrar no Uai pertím?",
+   "conferencia": "ok",
+   "ritmo_letras_s": 14.4,
+   "maior_pausa_s": 0.0,
+   "sobra_no_fim_s": 0.26,
+   "fala_s": 2.36,
+   "pergunta": {
+    "subida_tonica": {
+     "palavra_antes": "Uai",
+     "f0_antes_hz": 126,
+     "pico_hz": 145,
+     "t_pico_s": 2.011,
+     "st": 2.4
+    },
+    "ultima_vogal": {
+     "f0_inicio_hz": 108,
+     "f0_fim_hz": 103,
+     "st": -0.9,
+     "quadros_com_voz": 7
+    },
+    "palavra": "pertím?",
+    "de_s": 1.921,
+    "ate_s": 2.521,
+    "f0_inicio_hz": 139,
+    "f0_min_hz": 87,
+    "t_min_s": 2.361,
+    "f0_fim_hz": 105,
+    "subida_st": 3.4,
+    "fim_vs_inicio_st": -4.9,
+    "sobe": false,
+    "contorno_hz": [
+     0,
+     0,
+     0,
+     0,
+     142,
+     138,
+     140,
+     138,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     116,
+     105,
+     0,
+     87,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "pertim": [
+    {
+     "grafia": "Uai pertím",
+     "F1_PER_max_hz": 2157,
+     "E_aberto": true,
+     "vogal_PER": {
+      "dur": 0.086,
+      "f0": 139
+     },
+     "vogal_TIM": {
+      "dur": 0.086,
+      "f0": 109
+     },
+     "forca": "PER",
+     "F2_meio": 2598,
+     "F2_fim": 2306,
+     "fim": "in? (F2 alto)"
+    }
+   ]
+  }
+ ]
+}

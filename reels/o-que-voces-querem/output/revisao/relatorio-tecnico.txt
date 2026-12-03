@@ -1,0 +1,93 @@
+REVISÃO TÉCNICA · Reel "O que ocês querem encontrar no UaiPertim?" · reels/o-que-voces-querem/output/uaipertim-o-que-voces-querem.mp4
+24.00 s · 720 quadros a 30 fps
+
+FORMATO E SOM
+OK     vídeo h264 yuv420p 1080×1920
+OK     30 fps
+OK     duração 24.00 s (20–28 s)
+OK     áudio aac 48000 Hz, 2 canais
+OK     -14.1 LUFS integrados (alvo −14)
+OK     pico real -1.6 dBTP (≤ −1)
+OK     a trilha animada do app, no nível padrão (sem "trilha_db"), como no "Olha ele por dentro!" e no "Bateu a fome?"
+OK     nível da trilha: -13.1 dB da voz (LUFS); no "Olha ele por dentro!", -12.9 dB (diferença -0.2 dB; tolerância 1 dB)
+OK     a trilha toca no gancho (-28.6 LUFS nos primeiros 3 s) e no fecho (-22.7 LUFS de 21.4 a 24.0 s, na pista da música)
+OK     a voz em destaque: a trilha fica 13.1 dB abaixo dela
+
+RITMO (trilha animada, 120 BPM: uma batida a cada 0,5 s)
+OK     cena 1 abertura: 0.00–3.00 s = batidas 0–6; fala 0.08–2.44 s dentro dela
+OK     cena 2 ponte: 3.00–6.50 s = batidas 6–13; fala 3.10–5.96 s dentro dela
+OK     cena 3 hamburgueria: 6.50–10.50 s = batidas 13–21; fala 6.60–10.23 s dentro dela
+OK     cena 4 pizzaria: 10.50–13.50 s = batidas 21–27; fala 10.60–13.10 s dentro dela
+OK     cena 5 farmacia: 13.50–16.50 s = batidas 27–33; fala 13.60–16.21 s dentro dela
+OK     cena 6 fecho: 16.50–24.00 s = batidas 33–48; fala 16.62–21.13 s dentro dela
+OK     a logo do fecho fica parada nos últimos 3.64 s (mínimo 3 s)
+
+VOZ
+OK     o texto falado é o roteiro, cena a cena
+OK     Victor Pinho (LuQ9eaWO9yCQrR73VQFa), eleven_v4, perfil "narracao"
+OK     "UaiPertim" vai para a voz como "Uai pertím" (e "Pertim" nunca sem acento); na tela, "UaiPertim"
+OK     "o Glória" no masculino (nunca "a/da/na/de Glória")
+OK     sem "aguarde" e sem "não é app"
+OK     sem "frete" (na fala, na tela e na legenda do post: sempre "entrega")
+OK     sem WhatsApp (nem de suporte) na fala e na legenda do post
+OK     sem a Cartao.png (não usar por enquanto) e sem a tela "Falta só pagar"
+OK     sem número de lojas nem data de lançamento (o cabeçalho da legenda é a data da postagem)
+OK     o cliente escolhe só entre entrega e retirada (a loja decide entre a equipe dela e a rede)
+OK     sem prazo de entrega prometido (na fala, nas telas desenhadas e na legenda do post)
+OK     o Pertim olha para a câmera (olhar no centro) e nunca aparece bravo (sem "apressado")
+OK     legenda do post: o texto pedido, as hashtags locais e o comentário fixado que puxa nomes de lojas
+
+SUGESTÕES, NÃO LOJAS (a regra principal)
+OK     tela (o código da composição, sem os comentários): sem "disponível", "já tem", "loja parceira", preço, cardápio, tela do app nem nome de loja
+OK     fala e legenda gravada: sem "disponível", "já tem", "loja parceira", preço, cardápio, tela do app nem nome de loja
+OK     legenda do post: sem "disponível", "já tem", "loja parceira", preço, cardápio, tela do app nem nome de loja
+OK     capa: sem "disponível", "já tem", "loja parceira", preço, cardápio, tela do app nem nome de loja
+OK     as categorias aparecem como sugestão do público ("Vocês pediram:", "Sugestão de vocês", "Apareceu nos Stories")
+OK     quadro a quadro (OCR de 48 quadros, 1 a cada 0,5 s): nenhum texto de loja participante na tela
+     lido no fecho (OCR): JAEAAHAE E você, qual comércio do Glória gostaria de ver por aqui? Sugestões de vocês pos Runs! UVaiPertim Quaipertim Em breve em São João Batista do Glória O-
+     cena 1: seed 0 · 2.36 s · enviado "O que ocês querem encontrar no Uai pertím?" · reels/o-que-voces-querem/tomadas/cap-00/W-manual.mp3
+     cena 2: seed 0 · 2.86 s · enviado "Perguntamos nos Stories, e ocês responderam!" · reels/o-que-voces-querem/tomadas/cap-01/W-manual.mp3
+     cena 3: seed 0 · 3.63 s · enviado "Teve quem pediu hamburgueria, daquelas de encher a boca!" · reels/o-que-voces-querem/tomadas/cap-02/W-manual.mp3
+     cena 4: seed 0 · 2.50 s · enviado "Pizzaria, com o queijo esticando…" · reels/o-que-voces-querem/tomadas/cap-03/W-manual.mp3
+     cena 5: seed 0 · 2.62 s · enviado "E farmácia também, pra quando a gente precisar." · reels/o-que-voces-querem/tomadas/cap-04/W-manual.mp3
+     cena 6: seed 0 · 4.51 s · enviado "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!" · reels/o-que-voces-querem/tomadas/cap-05/W-manual.mp3
+OK     as perguntas marcadas ("pergunta": true) são a da abertura e a do fecho; as duas têm de subir no fim
+
+PITCH · A PERGUNTA DA CENA 1 ("O que ocês querem encontrar no UaiPertim?")
+     tomada usada: reels/o-que-voces-querem/tomadas/cap-00/W-manual.mp3 (gerada à mão no site do ElevenLabs; o tempo de cada palavra por alinhamento forçado local)
+     o F0 vai de 151 Hz ("no") para 145 Hz no pico de "pertím" (em 2.01 s); a última vogal: -0.9 st
+FALHA  a pergunta sobe até a tônica de "pertím": -0.7 st (mínimo +8 st)
+FALHA  o fim da pergunta não cai: a última vogal de "pertím" vai -0.9 st
+FALHA  "Uai pertím" fecha em "im" (F2 cai ≥ 300 Hz no fim): F2 2598 → 2306 Hz (in? (F2 alto))
+     gráfico: output/revisao/f0-cena-1.png
+
+PITCH · A PERGUNTA DA CENA 6 ("E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!")
+     tomada usada: reels/o-que-voces-querem/tomadas/cap-05/W-manual.mp3 (gerada à mão no site do ElevenLabs; o tempo de cada palavra por alinhamento forçado local)
+     o F0 vai de 137 Hz ("por") para 137 Hz no pico de "aqui" (em 2.89 s); a última vogal: +nan st
+FALHA  a pergunta sobe até a tônica de "aqui": +0.0 st (mínimo +8 st)
+FALHA  o fim da pergunta não cai: a última vogal de "aqui" vai +nan st
+     gráfico: output/revisao/f0-cena-6.png
+
+LEGENDA (a nova, da Coisa de mineiro #03)
+OK     a legenda bate com a fala, cena a cena (o texto da tela, na ordem, com a grafia oficial)
+OK     nenhum bloco atravessa a troca de cena
+OK     blocos curtos (até 2 linhas, até 4 palavras)
+OK     legenda na faixa segura: x 132–888, y 1382–1548 (x 110–906, y 1372–1565: abaixo dos pés, fora da coluna de botões e acima da descrição)
+OK     legenda sem palavras grudadas: o espaço entre as palavras nunca some (nenhum par encostado em nenhum quadro); menor vão entre duas palavras: 14 px
+
+BORDAS (máscara do conteúdo, sem o fundo; 10 quadros/s)
+     o conteúdo ocupa no máximo x 46–1020, até y 1762 (entrando e saindo incluídos)
+OK     nada parado cortado pela borda
+OK     parado, tudo a ≥ 30 px das bordas laterais e de baixo
+OK     nada parado na coluna de botões do Instagram (x ≥ 940, y 1060–1560)
+
+CAPA (3:4, padrão da grade)
+OK     capa-3x4.png 1080×1440 (o recorte da grade, y 240–1680 da capa 9:16)
+OK     todo o conteúdo da capa em x 150–929 (regra x 135–945: vale na grade e na aba Reels), y 84–1333 do 3:4
+
+RESULTADO: ajustar
+  a pergunta sobe até a tônica de "pertím": -0.7 st (mínimo +8 st)
+  o fim da pergunta não cai: a última vogal de "pertím" vai -0.9 st
+  "Uai pertím" fecha em "im" (F2 cai ≥ 300 Hz no fim): F2 2598 → 2306 Hz (in? (F2 alto))
+  a pergunta sobe até a tônica de "aqui": +0.0 st (mínimo +8 st)
+  o fim da pergunta não cai: a última vogal de "aqui" vai +nan st
