@@ -1,0 +1,171 @@
+{
+ "id": "o-que-voces-querem",
+ "titulo": "O que ocês querem encontrar no UaiPertim?",
+ "marca": "@uaipertim",
+ "perfil_voz": "narracao",
+ "trilha": "animada",
+ "bpm": 120,
+ "legenda": true,
+ "grade": true,
+ "logo_pronta": 0.6,
+ "limites": [
+  20.0,
+  28.0
+ ],
+ "limites_fecho": [
+  5.0,
+  8.0
+ ],
+ "_doc": "Reel 'O que ocês querem encontrar no UaiPertim?' (Instagram @uaipertim, resposta aos Stories 'O Glória pertim'): devolve as SUGESTÕES DO PÚBLICO (hamburgueria, pizzaria, farmácia) para continuar a conversa e puxar nomes de comércios. REGRA: as categorias são sugestões, nunca lojas participantes: sem telas de loja, cardápio, preço, nome de loja (nem fictícia), 'disponível' ou 'já tem'; cada categoria é só um ícone/ilustração com o balão 'Sugestão de vocês'. Narrado pelo Pertim (rig 2D atual). Pipeline do Explica, Sô! (voz.py, linha.py, audio.py) + a composição Remotion OQueVocesQuerem (src/o-que-voces-querem/). 'grade': true = todo corte numa batida da trilha animada (120 BPM), no nível padrão (sem trilha_db).",
+ "_doc_pronuncia": "'UaiPertim' vai para a voz como 'Uai pertím' e 'Pertim'/'pertim' como 'pertím' (só o texto enviado; na tela e na legenda, a grafia oficial). 'ocês' vai como se fala.",
+ "pronuncia": {
+  "UaiPertim": "Uai pertím",
+  "Pertim": "pertím",
+  "pertim": "pertím"
+ },
+ "capitulos": [
+  {
+   "rotulo": "CENA 1 · abertura",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 6,
+   "inicio": 0.08,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "O que ocês querem encontrar no UaiPertim?",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "abertura"
+   },
+   "chaves": [
+    "UaiPertim?"
+   ],
+   "pergunta": true
+  },
+  {
+   "rotulo": "CENA 2 · ponte",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 4,
+   "inicio": 0.1,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Perguntamos nos Stories, e ocês responderam!",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "ponte"
+   },
+   "chaves": [
+    "Stories,",
+    "responderam!"
+   ]
+  },
+  {
+   "rotulo": "CENA 3 · hamburgueria",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 8,
+   "inicio": 0.1,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Teve quem pediu hamburgueria, daquelas de encher a boca!",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "hamburgueria"
+   },
+   "chaves": [
+    "hamburgueria,"
+   ]
+  },
+  {
+   "rotulo": "CENA 4 · pizzaria",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 6,
+   "inicio": 0.1,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "Pizzaria, com o queijo esticando…",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "pizzaria"
+   },
+   "chaves": [
+    "Pizzaria,",
+    "queijo"
+   ]
+  },
+  {
+   "rotulo": "CENA 5 · farmácia",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 6,
+   "inicio": 0.1,
+   "segura": 0.05,
+   "fala": [
+    {
+     "texto": "E farmácia também, pra quando a gente precisar.",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "farmacia"
+   },
+   "chaves": [
+    "farmácia"
+   ]
+  },
+  {
+   "rotulo": "FECHO",
+   "titulo": [
+    "",
+    ""
+   ],
+   "batidas": 12,
+   "inicio": 0.12,
+   "segura": 0.4,
+   "fala": [
+    {
+     "texto": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!",
+     "apoio": null
+    }
+   ],
+   "diagrama": {
+    "tipo": "fecho",
+    "logo": {
+     "em": "Conta"
+    }
+   },
+   "chaves": [
+    "Glória",
+    "aqui?",
+    "comentários!"
+   ],
+   "pergunta": true
+  }
+ ],
+ "_doc_chaves": "'chaves' de cada capítulo: as palavras-chave da legenda gravada (ficam em amarelo/laranja depois de ditas).",
+ "_doc_pergunta": "'pergunta': true nas falas 1 e 6: as perguntas da abertura ('…no UaiPertim?') e do fecho ('…ver por aqui?') sobem no fim: o F0 sobe ≥ +8 st da palavra anterior até o pico na última palavra da pergunta (a regra das tomadas; o qa.py confere)."
+}

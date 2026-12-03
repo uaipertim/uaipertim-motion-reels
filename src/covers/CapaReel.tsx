@@ -1,4 +1,5 @@
 import React from "react";
+import { Cruz, Hamburguer, PizzaInteira } from "../o-que-voces-querem/OQueVocesQuerem";
 import { AbsoluteFill, Img, staticFile } from "remotion";
 import { C, FONT, W } from "../config/theme";
 import { Sunburst } from "../components/Decor";
@@ -24,7 +25,7 @@ export type CapaReelProps = {
   semFundo?: boolean;   // só para o QA: sem o fundo (creme, raios e halo), para medir onde está o conteúdo
   margem?: number;  // a margem lateral do título e dos brilhos (padrão 110; 135 = a regra das capas que valem na grade E na aba Reels)
 };
-type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro";
+type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro" | "pediram";
 
 const SAFE = { x0: 110, x1: 970, y0: 300, y1: 1620 };
 const SELO_Y = 372;                                     // centro do selo
@@ -448,7 +449,25 @@ const Primeiro: React.FC = () => {
   );
 };
 
-const ILUSTRACOES: Record<Ilustracao, React.FC> = { mesa: Mesa, "nao-e-app": NaoEApp, entrega: Entrega, vaga: Vaga, fome: Fome, dentro: Dentro, cesta: Cesta, entregador: Entregador, acompanha: Acompanha, primeiro: Primeiro };
+// 11 · O que ocês querem?: as 3 sugestões do público (hambúrguer, pizza, cruz de farmácia) em cartões, só ícones (nada de loja)
+const Pediram: React.FC = () => {
+  const s = 210, xs = [18, 273, 528], ys = [250, 190, 250];
+  const itens = [<Hamburguer key="h" s={150} />, <PizzaInteira key="p" s={150} falta={false} />, <Cruz key="c" s={140} />];
+  return (
+    <>
+      <Svg abs><ellipse cx="378" cy="560" rx="330" ry="14" fill="#000" opacity="0.08" /></Svg>
+      {itens.map((it, i) => (
+        <div key={i} style={{ position: "absolute", left: xs[i], top: ys[i], width: s, height: s, borderRadius: 52, background: "#fff", border: "7px solid #EADBC6", boxShadow: "0 12px 0 #E2CDB2",
+          display: "flex", alignItems: "center", justifyContent: "center", boxSizing: "border-box", transform: `rotate(${[-7, 0, 7][i]}deg)` }}>{it}</div>
+      ))}
+      {[[200, 120, 44, C.amarelo], [560, 110, 36, C.coral], [380, 520, 30, C.amarelo]].map(([x, y, sz, c], i) => (
+        <div key={i} style={{ position: "absolute", left: (x as number) - (sz as number) / 2, top: (y as number) - (sz as number) / 2 }}><StarShape size={sz as number} color={c as string} /></div>
+      ))}
+    </>
+  );
+};
+
+const ILUSTRACOES: Record<Ilustracao, React.FC> = { mesa: Mesa, "nao-e-app": NaoEApp, entrega: Entrega, vaga: Vaga, fome: Fome, dentro: Dentro, cesta: Cesta, entregador: Entregador, acompanha: Acompanha, primeiro: Primeiro, pediram: Pediram };
 
 // ---------------------------------------------------------------- a capa
 const TWINK: Array<[number, number]> = [[150, 470], [930, 520], [130, 1120], [950, 1100], [170, 1560], [910, 1570]];

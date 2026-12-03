@@ -1,0 +1,74 @@
+{
+ "_doc": "Layout do Reel 'O que ocês querem encontrar no UaiPertim?' (1080×1920, 30 fps). Lido pela composição (src/o-que-voces-querem/), por scripts/preparar.py e pelo qa.py. A legenda (pop) é a da série (x 110–906, y 1372–1565). Nada parado na coluna de botões do Instagram (x ≥ 940, y 1060–1560). Sem telas do app: cada sugestão do público é só uma ilustração.",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "botoes": [
+  940,
+  1060,
+  1080,
+  1560
+ ],
+ "legenda_pop": {
+  "cx": 508,
+  "top": 1400,
+  "size": 72,
+  "linha": 88,
+  "size2": 60,
+  "linha2": 66,
+  "maxW": 796,
+  "x0": 110,
+  "x1": 906,
+  "_doc": "a legenda nova (a da Coisa de mineiro #03): uma linha na letra grande; se não couber, duas na menor; sempre em x 110–906"
+ },
+ "titulo": {
+  "y": 270,
+  "size": 84
+ },
+ "palco": {
+  "cx": 540,
+  "cy": 830
+ },
+ "pertim": {
+  "abertura": {
+   "cx": 590,
+   "base": 1340,
+   "altura": 520
+  },
+  "lado": {
+   "cx": 250,
+   "base": 1340,
+   "altura": 400
+  },
+  "fecho": {
+   "cx": 175,
+   "base": 1355,
+   "altura": 240
+  }
+ },
+ "fecho": {
+  "pergunta": {
+   "y": 250,
+   "size": 62
+  },
+  "icones": {
+   "y": 560,
+   "s": 150,
+   "gap": 40
+  },
+  "logo": {
+   "cx": 540,
+   "cy": 860,
+   "d": 220
+  },
+  "arroba": {
+   "y": 982
+  },
+  "embreve": {
+   "y": 1046
+  },
+  "cta": {
+   "y": 1112
+  }
+ }
+}

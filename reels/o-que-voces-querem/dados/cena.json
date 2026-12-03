@@ -1,0 +1,109 @@
+{
+ "duracao": 25.0,
+ "fps": 30,
+ "quadros": 750,
+ "batida": 0.5,
+ "bpm": 120.0,
+ "cenas": [
+  {
+   "n": 0,
+   "tipo": "abertura",
+   "t0": 0.0,
+   "t1": 3.0,
+   "voz_t0": 0.08,
+   "voz_t1": 2.719,
+   "texto": "O que ocês querem encontrar no UaiPertim?"
+  },
+  {
+   "n": 1,
+   "tipo": "ponte",
+   "t0": 3.0,
+   "t1": 6.5,
+   "voz_t0": 3.1,
+   "voz_t1": 6.053,
+   "texto": "Perguntamos nos Stories, e ocês responderam!"
+  },
+  {
+   "n": 2,
+   "tipo": "hamburgueria",
+   "t0": 6.5,
+   "t1": 10.5,
+   "voz_t0": 6.6,
+   "voz_t1": 10.286,
+   "texto": "Teve quem pediu hamburgueria, daquelas de encher a boca!"
+  },
+  {
+   "n": 3,
+   "tipo": "pizzaria",
+   "t0": 10.5,
+   "t1": 13.5,
+   "voz_t0": 10.6,
+   "voz_t1": 12.809,
+   "texto": "Pizzaria, com o queijo esticando…"
+  },
+  {
+   "n": 4,
+   "tipo": "farmacia",
+   "t0": 13.5,
+   "t1": 17.0,
+   "voz_t0": 13.6,
+   "voz_t1": 16.684,
+   "texto": "E farmácia também, pra quando a gente precisar."
+  },
+  {
+   "n": 5,
+   "tipo": "fecho",
+   "t0": 17.0,
+   "t1": 25.0,
+   "voz_t0": 17.12,
+   "voz_t1": 22.561,
+   "texto": "E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!"
+  }
+ ],
+ "eventos": {
+  "abertura": {
+   "chuva": 0.15,
+   "app": 2.016
+  },
+  "ponte": {
+   "selo": 4.13,
+   "pilha": 5.237
+  },
+  "hamburgueria": {
+   "balao": 6.6,
+   "item": 7.589,
+   "boca": 9.41
+  },
+  "pizzaria": {
+   "balao": 10.55,
+   "item": 10.57,
+   "estica": 11.677
+  },
+  "farmacia": {
+   "balao": 13.55,
+   "item": 13.671,
+   "sacola": 16.083
+  },
+  "fecho": {
+   "icones": 17.667,
+   "vaga": 20.479,
+   "logo": {
+    "entra": 20.894,
+    "parada": 21.494
+   },
+   "embreve": 21.244,
+   "cta": 21.114,
+   "pisca": 22.861
+  }
+ },
+ "piscadas": [
+  1.0,
+  4.479,
+  6.529,
+  9.379,
+  12.892,
+  16.798,
+  20.818
+ ],
+ "piscada_dur": 0.16
+}
