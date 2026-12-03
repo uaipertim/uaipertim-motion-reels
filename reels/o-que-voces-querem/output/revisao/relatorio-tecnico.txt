@@ -58,7 +58,7 @@ PITCH · A PERGUNTA DA CENA 1 ("O que ocês querem encontrar no UaiPertim?")
      o F0 vai de 151 Hz ("no") para 145 Hz no pico de "pertím" (em 2.01 s); a última vogal: -0.9 st
 FALHA  a pergunta sobe até a tônica de "pertím": -0.7 st (mínimo +8 st)
 FALHA  o fim da pergunta não cai: a última vogal de "pertím" vai -0.9 st
-FALHA  "Uai pertím" fecha em "im" (F2 cai ≥ 300 Hz no fim): F2 2598 → 2306 Hz (in? (F2 alto))
+FALHA  "Uai pertím" fecha em "im" (F2 cai ≥ 300 Hz no fim): F2 2269 → 2282 Hz (in? (F2 alto))
      gráfico: output/revisao/f0-cena-1.png
 
 PITCH · A PERGUNTA DA CENA 6 ("E você, qual comércio do Glória gostaria de ver por aqui? Conta nos comentários!")
@@ -88,6 +88,6 @@ OK     todo o conteúdo da capa em x 150–929 (regra x 135–945: vale na grade
 RESULTADO: ajustar
   a pergunta sobe até a tônica de "pertím": -0.7 st (mínimo +8 st)
   o fim da pergunta não cai: a última vogal de "pertím" vai -0.9 st
-  "Uai pertím" fecha em "im" (F2 cai ≥ 300 Hz no fim): F2 2598 → 2306 Hz (in? (F2 alto))
+  "Uai pertím" fecha em "im" (F2 cai ≥ 300 Hz no fim): F2 2269 → 2282 Hz (in? (F2 alto))
   a pergunta sobe até a tônica de "aqui": +0.0 st (mínimo +8 st)
   o fim da pergunta não cai: a última vogal de "aqui" vai +nan st

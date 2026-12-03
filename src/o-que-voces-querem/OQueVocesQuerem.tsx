@@ -195,10 +195,11 @@ const Ponte: React.FC<{ t: number; quadro: number }> = ({ t, quadro }) => {
 const BalaoSugestao: React.FC<{ e: number }> = ({ e }) =>
   e <= 0.01 ? null : (
     <div style={abs(0, 290, { width: 1080, display: "flex", justifyContent: "center", transform: `scale(${e})`, transformOrigin: "50% 100%" })}>
-      <div style={{ position: "relative", padding: "18px 40px", borderRadius: 40, background: "#fff", border: `6px solid ${C.coral}`, boxShadow: `0 8px 0 ${C.coralDark}`,
-        fontFamily: FONT, fontWeight: W.black, fontSize: 46, color: C.coral, whiteSpace: "nowrap", wordSpacing: 4 }}>
-        Sugestão de vocês
-        <svg width={44} height={30} viewBox="0 0 44 30" style={abs(60, 66)}><path d="M0 0 H44 L8 30 Z" fill={C.coral} /><path d="M7 0 H34 L12 18 Z" fill="#fff" /></svg>
+      <div style={{ position: "relative" }}>
+        {/* o rabicho: na borda de baixo, à esquerda, POR TRÁS do balão (fora da área do texto), apontando para a ilustração */}
+        <svg width={48} height={46} viewBox="0 0 48 46" style={{ position: "absolute", left: 54, bottom: -38, zIndex: 0 }}><path d="M0 0 H48 L10 46 Z" fill={C.coralDark} /></svg>
+        <div style={{ position: "relative", zIndex: 1, padding: "18px 40px", borderRadius: 40, background: "#fff", border: `6px solid ${C.coral}`, boxShadow: `0 8px 0 ${C.coralDark}`,
+          fontFamily: FONT, fontWeight: W.black, fontSize: 46, color: C.coral, whiteSpace: "nowrap", wordSpacing: 4 }}>Sugestão de vocês</div>
       </div>
     </div>
   );
