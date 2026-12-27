@@ -1,6 +1,7 @@
 import React from "react";
 import { Cruz, Hamburguer, PizzaInteira } from "../o-que-voces-querem/OQueVocesQuerem";
 import { AbsoluteFill, Img, staticFile } from "remotion";
+import { Cartinha } from "../que-tipo-de-cliente/Cartas";
 import { C, FONT, W } from "../config/theme";
 import { Sunburst } from "../components/Decor";
 import { StarShape, Twinkles } from "../components/Particles";
@@ -25,9 +26,10 @@ export type CapaReelProps = {
   semFundo?: boolean;   // só para o QA: sem o fundo (creme, raios e halo), para medir onde está o conteúdo
   tamanhoMax?: number;   // o maior tamanho do título (px): para o título caber com folga na faixa segura
   compacta?: boolean;   // tudo entre y 250 e y 1420: aparece inteiro no recorte da grade pelo MEIO (y 240–1680) e pelo TOPO (y 0–1440); assina embaixo
+  ateY?: number;    // nenhum brilho abaixo desta altura (ex.: 1500: o rodapé fica livre para o contador da grade)
   margem?: number;  // a margem lateral do título e dos brilhos (padrão 110; 135 = a regra das capas que valem na grade E na aba Reels)
 };
-type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro" | "pediram" | "tres";
+type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro" | "pediram" | "tres" | "cartas";
 
 const SAFE = { x0: 110, x1: 970, y0: 300, y1: 1620 };
 const SELO_Y = 372;                                     // centro do selo
@@ -512,11 +514,30 @@ const Tres: React.FC = () => {
   );
 };
 
-const ILUSTRACOES: Record<Ilustracao, React.FC> = { mesa: Mesa, "nao-e-app": NaoEApp, entrega: Entrega, vaga: Vaga, fome: Fome, dentro: Dentro, cesta: Cesta, entregador: Entregador, acompanha: Acompanha, primeiro: Primeiro, pediram: Pediram, tres: Tres };
+// 13 · Que tipo de cliente ocê é?: 3 cartas grandes em leque (só o desenho, sem texto) e o Pertim na frente
+const Cartas: React.FC = () => {
+  const alt = 372, wP = (280 * alt) / 284, w = 262, h = 384;
+  return (
+    <>
+      <Svg abs><ellipse cx="378" cy="584" rx="250" ry="14" fill="#000" opacity="0.09" /></Svg>
+      <div style={{ position: "absolute", left: 160 - w / 2, top: 118, transform: "rotate(-14deg)" }}><Cartinha n={2} w={w} h={h} emblema={0.6} numero={false} sobe={40} lado={-30} /></div>
+      <div style={{ position: "absolute", left: 596 - w / 2, top: 118, transform: "rotate(14deg)" }}><Cartinha n={1} w={w} h={h} emblema={0.64} numero={false} sobe={40} lado={26} /></div>
+      <div style={{ position: "absolute", left: 378 - 145, top: 6 }}><Cartinha n={0} w={290} h={424} emblema={0.6} numero={false} sobe={80} /></div>
+      <div style={{ position: "absolute", left: 378 - wP / 2, top: 592 - alt, width: wP, height: alt }}>
+        <Pertim v={1} pose="comemorando" expr="sorrindo" altura={alt} rig={{ olhar: [0, 0], centro: true }} />
+      </div>
+      {[[40, 40, 44, C.amarelo], [716, 34, 40, C.coral], [14, 520, 32, C.coral], [738, 510, 34, C.amarelo]].map(([x, y, sz, c], i) => (
+        <div key={i} style={{ position: "absolute", left: (x as number) - (sz as number) / 2, top: (y as number) - (sz as number) / 2 }}><StarShape size={sz as number} color={c as string} /></div>
+      ))}
+    </>
+  );
+};
+
+const ILUSTRACOES: Record<Ilustracao, React.FC> = { mesa: Mesa, "nao-e-app": NaoEApp, entrega: Entrega, vaga: Vaga, fome: Fome, dentro: Dentro, cesta: Cesta, entregador: Entregador, acompanha: Acompanha, primeiro: Primeiro, pediram: Pediram, tres: Tres, cartas: Cartas };
 
 // ---------------------------------------------------------------- a capa
 const TWINK: Array<[number, number]> = [[150, 470], [930, 520], [130, 1120], [950, 1100], [170, 1560], [910, 1570]];
-export const CapaReel: React.FC<CapaReelProps> = ({ id, selo, numero, icone, ilustracao, fundo, cor, layout, aviso, margem, semFundo, compacta }) => {
+export const CapaReel: React.FC<CapaReelProps> = ({ id, selo, numero, icone, ilustracao, fundo, cor, layout, aviso, margem, semFundo, compacta, ateY = 9999 }) => {
   if (!layout) throw new Error("CapaReel: layout é medido no calculateMetadata");
   const k = COR[cor];
   const bg = fundo === "pessego"
@@ -528,7 +549,7 @@ export const CapaReel: React.FC<CapaReelProps> = ({ id, selo, numero, icone, ilu
   return (
     <AbsoluteFill style={{ background: semFundo ? undefined : bg, overflow: "hidden" }}>
       {!semFundo && <Sunburst frame={0} cx={540} cy={iluY + ILU.h / 2} color={k.raio} opacity={0.12} />}
-      <Twinkles frame={14} seed={`capa-reel-${id}`} points={margem ? TWINK.map(([x, y]) => [Math.min(1080 - margem - 20, Math.max(margem + 20, x)), y] as [number, number]) : TWINK} size={34} />
+      <Twinkles frame={14} seed={`capa-reel-${id}`} points={margem ? TWINK.filter(([, y]) => y < ateY).map(([x, y]) => [Math.min(1080 - margem - 20, Math.max(margem + 20, x)), y] as [number, number]) : TWINK} size={34} />
       {!semFundo && <div style={{ position: "absolute", left: 540 - 400, top: iluY + ILU.h / 2 - 400, width: 800, height: 800, borderRadius: "50%", background: `radial-gradient(circle, ${k.halo}66 0%, ${k.halo}00 68%)` }} />}
       <div style={{ position: "absolute", top: seloY - 60, left: 0, right: 0, height: 120, display: "flex", justifyContent: "center", alignItems: "center" }}>
         <Selo texto={selo} numero={numero} icone={icone} />

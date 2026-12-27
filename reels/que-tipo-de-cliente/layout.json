@@ -1,0 +1,80 @@
+{
+ "_doc": "Layout do Reel 'Que tipo de cliente ocê é?' (1080×1920, 30 fps). A carta grande em x 120–960, y 214–1034; o Pertim embaixo dela; a legenda (pop) da série em x 110–906, y 1372–1565. Nada parado na coluna de botões do Instagram (x ≥ 940, y 1060–1560) nem abaixo de y 1565.",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "botoes": [
+  940,
+  1060,
+  1080,
+  1560
+ ],
+ "legenda_pop": {
+  "cx": 508,
+  "top": 1400,
+  "size": 72,
+  "linha": 88,
+  "size2": 60,
+  "linha2": 66,
+  "maxW": 796,
+  "x0": 110,
+  "x1": 906,
+  "_doc": "a legenda nova (a da Coisa de mineiro #03): uma linha na letra grande; se não couber, duas na menor; sempre em x 110–906"
+ },
+ "carta": {
+  "x": 120,
+  "y": 214,
+  "w": 840,
+  "h": 820
+ },
+ "pertim": {
+  "gancho": {
+   "cx": 520,
+   "base": 1362,
+   "altura": 400
+  },
+  "carta": {
+   "cx": 520,
+   "base": 1366,
+   "altura": 316
+  },
+  "fecho": {
+   "cx": 508,
+   "base": 1368,
+   "altura": 256
+  }
+ },
+ "gancho": {
+  "selo": {
+   "y": 222
+  },
+  "titulo": {
+   "y": 318,
+   "size": 112
+  },
+  "leque": {
+   "cx": 540,
+   "cy": 775
+  }
+ },
+ "fecho": {
+  "leque": {
+   "cx": 540,
+   "cy": 382
+  },
+  "logo": {
+   "cx": 540,
+   "cy": 712,
+   "d": 236
+  },
+  "arroba": {
+   "y": 836
+  },
+  "embreve": {
+   "y": 908
+  },
+  "cta": {
+   "y": 1000
+  }
+ }
+}

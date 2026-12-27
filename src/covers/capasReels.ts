@@ -15,5 +15,6 @@ export const CAPAS_REELS: CapaReelProps[] = [
   { id: "faltou-um-trem", selo: "CAUSO MINEIRO", icone: "balao", ilustracao: "mesa", titulo: ["Faltou um", "*trem* em casa?"], fundo: "pessego", cor: "coral", margem: 135 },
   { id: "o-que-voces-querem", selo: "VOCÊS PEDIRAM", icone: "megafone", ilustracao: "pediram", titulo: ["O que ocês querem", "no *UaiPertim*?"], fundo: "creme", cor: "coral", margem: 135, tamanhoMax: 76 },
   { id: "um-pedido-tres-pessoas", selo: "COMO FUNCIONA", icone: "pin", ilustracao: "tres", titulo: ["Um pedido,", "*três pessoas*"], fundo: "creme", cor: "amarelo", margem: 135, compacta: true },
+  { id: "que-tipo-de-cliente", selo: "QUAL É A SUA CARTA?", icone: "balao", ilustracao: "cartas", titulo: ["Que tipo de", "*cliente* ocê é?"], fundo: "creme", cor: "coral", margem: 135, ateY: 1480 },
   { id: "qual-comercio-precisa", selo: "CONTA PRA GENTE", icone: "megafone", ilustracao: "vaga", titulo: ["Qual comércio", "*PRECISA*", "estar aqui?"], fundo: "pessego", cor: "coral" },
 ];

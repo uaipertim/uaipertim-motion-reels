@@ -1,0 +1,130 @@
+{
+ "duracao": 52.5,
+ "fps": 30,
+ "quadros": 1575,
+ "batida": 0.5,
+ "bpm": 120.0,
+ "cenas": [
+  {
+   "n": 0,
+   "tipo": "gancho",
+   "t0": 0.0,
+   "t1": 2.5,
+   "voz_t0": 0.1,
+   "voz_t1": 2.239,
+   "texto": "Ocê sabe que tipo de cliente ocê é?"
+  },
+  {
+   "n": 1,
+   "tipo": "ansioso",
+   "t0": 2.5,
+   "t1": 12.5,
+   "voz_t0": 2.8,
+   "voz_t1": 11.871,
+   "texto": "O ansioso! Pergunta \"já saiu?\" de cinco em cinco minutos. No UaiPertim, ocê acompanha o pedido em tempo real, status por status."
+  },
+  {
+   "n": 2,
+   "tipo": "curioso",
+   "t0": 12.5,
+   "t1": 21.0,
+   "voz_t0": 12.8,
+   "voz_t1": 20.343,
+   "texto": "O curioso! Quer testar tudo que tem na cidade. Aqui tem cardápio, fotos e preços de várias lojas num lugar só."
+  },
+  {
+   "n": 3,
+   "tipo": "cacador",
+   "t0": 21.0,
+   "t1": 31.0,
+   "voz_t0": 21.3,
+   "voz_t1": 30.26,
+   "texto": "O caçador de pontos! Não perde uma promoção. Cada pedido concluído rende Pão de Queijo Points, e os pontos viram cupom de desconto."
+  },
+  {
+   "n": 4,
+   "tipo": "apressado",
+   "t0": 31.0,
+   "t1": 39.0,
+   "voz_t0": 31.3,
+   "voz_t1": 38.384,
+   "texto": "O apressado! Passa na loja no caminho de casa. Pede pelo app e busca no balcão, é só escolher retirada."
+  },
+  {
+   "n": 5,
+   "tipo": "indeciso",
+   "t0": 39.0,
+   "t1": 47.5,
+   "voz_t0": 39.3,
+   "voz_t1": 46.944,
+   "texto": "O indeciso! Fica meia hora escolhendo como pagar. Aqui dá pra pagar no Pix ou no cartão pelo app, ou na entrega."
+  },
+  {
+   "n": 6,
+   "tipo": "fecho",
+   "t0": 47.5,
+   "t1": 52.5,
+   "voz_t0": 47.9,
+   "voz_t1": 51.587,
+   "texto": "Comenta qual desses é ocê e marca aquele amigo que é assim!"
+  }
+ ],
+ "eventos": {
+  "gancho": {
+   "cliente": 1.363
+  },
+  "ansioso": {
+   "mania": 3.721,
+   "baloes": 4.323,
+   "poder": 7.334
+  },
+  "curioso": {
+   "mania": 13.721,
+   "poder": 16.251
+  },
+  "cacador": {
+   "mania": 22.853,
+   "poder": 24.65,
+   "cupom": 28.711
+  },
+  "apressado": {
+   "mania": 32.364,
+   "poder": 34.751,
+   "balcao": 36.289
+  },
+  "indeciso": {
+   "mania": 40.293,
+   "poder": 43.007,
+   "pix": 44.3,
+   "cartao": 44.89,
+   "entrega": 46.414
+  },
+  "fecho": {
+   "logo": {
+    "entra": 47.85,
+    "parada": 48.45
+   },
+   "embreve": 48.3,
+   "cta": 48.65,
+   "pisca": 51.787
+  }
+ },
+ "piscadas": [
+  1.333,
+  4.946,
+  7.596,
+  11.979,
+  15.892,
+  20.432,
+  24.418,
+  29.503,
+  32.143,
+  34.987,
+  37.58,
+  40.051,
+  46.528,
+  48.814,
+  51.412
+ ],
+ "piscada_dur": 0.16
+}
