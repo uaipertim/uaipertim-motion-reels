@@ -58,6 +58,8 @@ import { FUT, FaltouUmTrem, jakartaReady } from "./faltou-um-trem/FaltouUmTrem";
 import { STORY, StoriesGloria } from "./stories/StoriesGloria";
 import { OQV, OQueVocesQuerem } from "./o-que-voces-querem/OQueVocesQuerem";
 import { QTC, QueTipoDeCliente } from "./que-tipo-de-cliente/QueTipoDeCliente";
+import { mitoFonte } from "./mito-ou-verdade/MitoOuVerdade";
+import { MITO02 } from "./mito-ou-verdade/Artes02";
 import { QUIZ, QuizMineiro, QuizProps, duracaoLamina, medeQuiz } from "./quiz/QuizMineiro";
 import quiz01 from "../carrosseis/quiz/01-voce-e-mineiro-raiz.json";
 import facim02 from "../carrosseis/facim/02-como-vai-funcionar.json";
@@ -280,6 +282,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="CadeMeuPedido" component={CadeMeuPedido} durationInFrames={CMP.duracao} fps={CMP.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; return {}; }} />
     <Composition id="SeuPrimeiroPedido" component={SeuPrimeiroPedido} durationInFrames={SPP.duracao} fps={SPP.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; return {}; }} />
     <Composition id="QueTipoDeCliente" component={QueTipoDeCliente} durationInFrames={QTC.duracao} fps={QTC.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; return {}; }} />
+    <Composition id="MitoOuVerdade02" component={MITO02.Episodio} durationInFrames={MITO02.quadros} fps={MITO02.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; await mitoFonte; return {}; }} />
     <Composition id="FaltouUmTrem" component={FaltouUmTrem} durationInFrames={FUT.duracao} fps={FUT.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; await jakartaReady; return {}; }} />
     <Composition id="OQueVocesQuerem" component={OQueVocesQuerem} durationInFrames={OQV.duracao} fps={OQV.fps} width={1080} height={1920} defaultProps={{}} calculateMetadata={async () => { await fontsReady; return {}; }} />
     <Composition id="StoryGloria-1" component={StoriesGloria} durationInFrames={STORY.quadros} fps={STORY.fps} width={STORY.width} height={STORY.height} defaultProps={{ n: 1 as const }} calculateMetadata={async () => { await fontsReady; return {}; }} />

@@ -88,7 +88,7 @@ const ArteAnsioso: React.FC<{ t: number }> = ({ t }) => {
   );
 };
 
-const Acai: React.FC<{ s: number }> = ({ s }) => (
+export const Acai: React.FC<{ s: number }> = ({ s }) => (
   <svg width={s} height={s} viewBox="0 0 100 100"><path d="M18 38 H82 L73 92 Q72 97 67 97 H33 Q28 97 27 92 Z" fill="#5B2A6B" /><path d="M20 50 H80 L79 58 H21 Z" fill="#7B3F8E" /><ellipse cx="50" cy="37" rx="36" ry="15" fill="#6D3480" /><circle cx="36" cy="32" r="9" fill="#FFE8A8" /><circle cx="55" cy="28" r="9" fill="#FFE8A8" /><circle cx="68" cy="36" r="6" fill={C.coral} /><path d="M72 30 L84 4" stroke={C.verde} strokeWidth="6" strokeLinecap="round" /></svg>
 );
 const ITENS: Array<[string, string, React.ReactNode, string]> = [
@@ -328,7 +328,7 @@ const Fecho: React.FC<{ t: number }> = ({ t }) => {
 };
 
 // ================================================================ o toldo e a legenda (os da série)
-const Toldo: React.FC = () => {
+export const Toldo: React.FC = () => {
   const n = 12, sw = 1080 / n, h = 92;
   return (
     <svg width={1080} height={h + 40} style={abs(0, 0)}>
@@ -337,10 +337,10 @@ const Toldo: React.FC = () => {
     </svg>
   );
 };
-type PalavraPop = { w: string; t0: number; ate: number; chave?: boolean };
-type BlocoPop = { cena: number; t0: number; t1: number; size: number; linhas: PalavraPop[][] };
+export type PalavraPop = { w: string; t0: number; ate: number; chave?: boolean };
+export type BlocoPop = { cena: number; t0: number; t1: number; size: number; linhas: PalavraPop[][] };
 const ESCALA_ATIVA = 1.12, MARGEM = 0.24;
-const PalavraPopV: React.FC<{ p: PalavraPop; t: number; size: number; branca?: boolean }> = ({ p, t, size, branca }) => {
+export const PalavraPopV: React.FC<{ p: PalavraPop; t: number; size: number; branca?: boolean }> = ({ p, t, size, branca }) => {
   const entrou = t >= p.t0, ativa = entrou && t < p.ate;
   const s = !entrou ? 0.001 : outBack(entre(t, p.t0, p.t0 + 0.2), 1.2) * (ativa ? ESCALA_ATIVA : 1);
   const ouro = ativa || p.chave;

@@ -1,0 +1,42 @@
+{
+ "id": "mito-ou-verdade-02",
+ "titulo": "Mito ou verdade? EP.02",
+ "marca": "@uaipertim",
+ "perfil_voz": "narracao",
+ "trilha": "animada",
+ "bpm": 120,
+ "legenda": true,
+ "grade": true,
+ "logo_pronta": 0.6,
+ "limites": [30.0, 50.0],
+ "limites_fecho": [4.0, 6.0],
+ "_doc": "Série 'Mito ou verdade?', EP.02. Falas fechadas pelo cliente. Cada rodada tem 2 falas (a = a frase, b = a resposta) com ~1 s de suspense entre elas; 'arquivo' é o nome do áudio de cada fala em voz-manual/. Para o EP.03: copie esta pasta, troque os textos e escreva as artes (README).",
+ "pronuncia": {"UaiPertim": "Uai pertím", "Pertim": "pertím", "pertim": "pertím"},
+ "episodio": {
+  "numero": 2,
+  "gancho": {"titulo": ["*Mito* ou", "#verdade?#"], "bordao": "Pensa rápido, sô!"},
+  "rodadas": [
+   {"veredito": "mito", "frase": ["Só dá pra pedir", "*se tiver cartão.*"], "frase_curta": ["Só dá pra pedir", "*se tiver cartão.*"], "arte": "pagamento", "tam_frase": 88,
+    "resposta": ["Pix ou cartão pelo app,", "ou na entrega"], "tam": 52, "apoio": ["Na entrega, conforme as formas", "aceitas pela loja"], "ilustrativo": true},
+   {"veredito": "verdade", "frase": ["Dá pra repetir um", "pedido *sem montar*", "*tudo de novo.*"], "frase_curta": ["Dá pra repetir um pedido", "*sem montar tudo de novo.*"], "arte": "de-novo",
+    "resposta": ["Toca em Pedir de novo", "e confere a sacola"], "tam": 58, "ilustrativo": true},
+   {"veredito": "verdade", "frase": ["Dá pra *conversar*", "*com a loja* pelo app."], "frase_curta": ["Dá pra *conversar*", "*com a loja* pelo app."], "arte": "conversa",
+    "resposta": ["Cada pedido tem uma", "conversa com a loja"], "tam": 58, "ilustrativo": true},
+   {"veredito": "mito", "frase": ["Ocê escolhe", "*quem vai entregar.*"], "frase_curta": ["Ocê escolhe", "*quem vai entregar.*"], "arte": "quem-leva",
+    "resposta": ["Ocê escolhe entrega", "ou retirada. Quem leva,", "a loja decide"], "tam": 50, "ilustrativo": true}
+  ],
+  "fecho": {"cta": "Quantas ocê acertou? 👇"}
+ },
+ "capitulos": [
+  {"arquivo": "cap-00", "rotulo": "GANCHO", "titulo": ["", ""], "batidas": 6, "inicio": 0.1, "segura": 0.2, "fala": [{"texto": "Mito ou verdade tá de volta! Pensa rápido, sô!", "apoio": null}], "diagrama": {"tipo": "gancho"}, "chaves": ["Mito", "verdade"]},
+  {"arquivo": "cap-01a", "rotulo": "RODADA 1 · frase", "titulo": ["", ""], "batidas": 4, "inicio": 0.3, "segura": 0.7, "fala": [{"texto": "Só dá pra pedir se tiver cartão.", "apoio": null}], "diagrama": {"tipo": "frase"}, "chaves": ["cartão."]},
+  {"arquivo": "cap-01b", "rotulo": "RODADA 1 · resposta", "titulo": ["", ""], "batidas": 6, "inicio": 0.08, "segura": 0.35, "fala": [{"texto": "Mito! Dá pra pagar no Pix ou no cartão pelo app, ou na entrega, e até pedir troco.", "apoio": null}], "diagrama": {"tipo": "resposta"}, "eventos": {"pix": "Pix", "cartao": "cartão", "entrega": "entrega", "troco": "até"}, "chaves": ["Mito!", "Pix", "cartão", "entrega,", "troco."]},
+  {"arquivo": "cap-02a", "rotulo": "RODADA 2 · frase", "titulo": ["", ""], "batidas": 4, "inicio": 0.3, "segura": 0.7, "fala": [{"texto": "Dá pra repetir um pedido sem montar tudo de novo.", "apoio": null}], "diagrama": {"tipo": "frase"}, "chaves": ["repetir"]},
+  {"arquivo": "cap-02b", "rotulo": "RODADA 2 · resposta", "titulo": ["", ""], "batidas": 6, "inicio": 0.08, "segura": 0.35, "fala": [{"texto": "Verdade! Toca em pedir de novo, confere a sacola e pronto.", "apoio": null}], "diagrama": {"tipo": "resposta"}, "eventos": {"toca": "pedir", "confere": "confere", "pronto": "pronto"}, "chaves": ["Verdade!", "pedir de novo,", "sacola"]},
+  {"arquivo": "cap-03a", "rotulo": "RODADA 3 · frase", "titulo": ["", ""], "batidas": 4, "inicio": 0.3, "segura": 0.7, "fala": [{"texto": "Dá pra conversar com a loja pelo app.", "apoio": null}], "diagrama": {"tipo": "frase"}, "chaves": ["conversar"]},
+  {"arquivo": "cap-03b", "rotulo": "RODADA 3 · resposta", "titulo": ["", ""], "batidas": 6, "inicio": 0.08, "segura": 0.35, "fala": [{"texto": "Verdade! Cada pedido tem uma conversa direta com a loja.", "apoio": null}], "diagrama": {"tipo": "resposta"}, "eventos": {"cliente": "Cada", "digita": "tem", "loja": "conversa"}, "chaves": ["Verdade!", "conversa", "loja."]},
+  {"arquivo": "cap-04a", "rotulo": "RODADA 4 · frase", "titulo": ["", ""], "batidas": 4, "inicio": 0.3, "segura": 0.7, "fala": [{"texto": "Ocê escolhe quem vai entregar.", "apoio": null}], "diagrama": {"tipo": "frase"}, "chaves": ["entregar."]},
+  {"arquivo": "cap-04b", "rotulo": "RODADA 4 · resposta", "titulo": ["", ""], "batidas": 6, "inicio": 0.08, "segura": 0.35, "fala": [{"texto": "Mito! Ocê escolhe entrega ou retirada. Quem leva, a loja decide.", "apoio": null}], "diagrama": {"tipo": "resposta"}, "eventos": {"entrega": "entrega", "retirada": "retirada", "quem": "Quem", "decide": "loja"}, "chaves": ["Mito!", "entrega", "retirada.", "loja"]},
+  {"arquivo": "cap-05", "rotulo": "FECHO", "titulo": ["", ""], "batidas": 8, "inicio": 0.4, "segura": 1.0, "fala": [{"texto": "Conta aí nos comentários quantas ocê acertou!", "apoio": null}], "diagrama": {"tipo": "fecho", "logo": {"em": "Conta"}}, "chaves": ["comentários", "acertou!"]}
+ ]
+}

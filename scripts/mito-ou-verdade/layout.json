@@ -1,0 +1,18 @@
+{
+ "_doc": "Layout da série 'Mito ou verdade?' (1080×1920, 30 fps), igual para todos os episódios. A legenda em x 110–906, y 1372–1565; nada parado na coluna de botões (x ≥ 940, y 1060–1560) nem abaixo de y 1565.",
+ "W": 1080,
+ "H": 1920,
+ "fps": 30,
+ "legenda_pop": {
+  "cx": 508,
+  "top": 1400,
+  "size": 72,
+  "linha": 88,
+  "size2": 60,
+  "linha2": 66,
+  "maxW": 796,
+  "x0": 110,
+  "x1": 906,
+  "_doc": "a legenda nova (a da Coisa de mineiro #03): uma linha na letra grande; se não couber, duas na menor; sempre em x 110–906"
+ }
+}

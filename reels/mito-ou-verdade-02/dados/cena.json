@@ -1,0 +1,185 @@
+{
+ "duracao": 43.0,
+ "fps": 30,
+ "quadros": 1290,
+ "previa": true,
+ "cenas": [
+  {
+   "n": 0,
+   "tipo": "gancho",
+   "t0": 0.0,
+   "t1": 4.0,
+   "voz_t0": 0.1,
+   "voz_t1": 3.32,
+   "texto": "Mito ou verdade tá de volta! Pensa rápido, sô!"
+  },
+  {
+   "n": 1,
+   "tipo": "frase",
+   "t0": 4.0,
+   "t1": 7.0,
+   "voz_t0": 4.3,
+   "voz_t1": 6.266,
+   "texto": "Só dá pra pedir se tiver cartão."
+  },
+  {
+   "n": 2,
+   "tipo": "resposta",
+   "t0": 7.0,
+   "t1": 13.0,
+   "voz_t0": 7.08,
+   "voz_t1": 12.587,
+   "texto": "Mito! Dá pra pagar no Pix ou no cartão pelo app, ou na entrega, e até pedir troco."
+  },
+  {
+   "n": 3,
+   "tipo": "frase",
+   "t0": 13.0,
+   "t1": 17.5,
+   "voz_t0": 13.3,
+   "voz_t1": 16.356,
+   "texto": "Dá pra repetir um pedido sem montar tudo de novo."
+  },
+  {
+   "n": 4,
+   "tipo": "resposta",
+   "t0": 17.5,
+   "t1": 22.0,
+   "voz_t0": 17.58,
+   "voz_t1": 21.574,
+   "texto": "Verdade! Toca em pedir de novo, confere a sacola e pronto."
+  },
+  {
+   "n": 5,
+   "tipo": "frase",
+   "t0": 22.0,
+   "t1": 25.5,
+   "voz_t0": 22.3,
+   "voz_t1": 24.581,
+   "texto": "Dá pra conversar com a loja pelo app."
+  },
+  {
+   "n": 6,
+   "tipo": "resposta",
+   "t0": 25.5,
+   "t1": 30.0,
+   "voz_t0": 25.58,
+   "voz_t1": 29.384,
+   "texto": "Verdade! Cada pedido tem uma conversa direta com a loja."
+  },
+  {
+   "n": 7,
+   "tipo": "frase",
+   "t0": 30.0,
+   "t1": 33.0,
+   "voz_t0": 30.3,
+   "voz_t1": 32.206,
+   "texto": "Ocê escolhe quem vai entregar."
+  },
+  {
+   "n": 8,
+   "tipo": "resposta",
+   "t0": 33.0,
+   "t1": 38.5,
+   "voz_t0": 33.08,
+   "voz_t1": 37.751,
+   "texto": "Mito! Ocê escolhe entrega ou retirada. Quem leva, a loja decide."
+  },
+  {
+   "n": 9,
+   "tipo": "fecho",
+   "t0": 38.5,
+   "t1": 43.0,
+   "voz_t0": 38.9,
+   "voz_t1": 41.794,
+   "texto": "Conta aí nos comentários quantas ocê acertou!"
+  }
+ ],
+ "eventos": {
+  "gancho": {
+   "mito": 0.07,
+   "verdade": 0.559,
+   "bordao": 2.141
+  },
+  "rodadas": [
+   {
+    "t0": 4.0,
+    "suspense": 6.316,
+    "bate": 7.0,
+    "abre": 7.62,
+    "fim": 13.0,
+    "pausa": 0.814,
+    "eventos": {
+     "pix": 8.663,
+     "cartao": 9.253,
+     "entrega": 10.777,
+     "troco": 11.569
+    }
+   },
+   {
+    "t0": 13.0,
+    "suspense": 16.406,
+    "bate": 17.5,
+    "abre": 18.12,
+    "fim": 22.0,
+    "pausa": 1.224,
+    "eventos": {
+     "toca": 18.889,
+     "confere": 19.924,
+     "pronto": 21.116
+    }
+   },
+   {
+    "t0": 22.0,
+    "suspense": 24.631,
+    "bate": 25.5,
+    "abre": 26.12,
+    "fim": 30.0,
+    "pausa": 0.999,
+    "eventos": {
+     "cliente": 26.4,
+     "digita": 27.174,
+     "loja": 27.663
+    }
+   },
+   {
+    "t0": 30.0,
+    "suspense": 32.256,
+    "bate": 33.0,
+    "abre": 33.62,
+    "fim": 38.5,
+    "pausa": 0.874,
+    "eventos": {
+     "entrega": 34.46,
+     "retirada": 35.163,
+     "quem": 36.084,
+     "decide": 36.977
+    }
+   }
+  ],
+  "fecho": {
+   "logo": {
+    "entra": 38.8,
+    "parada": 39.4
+   },
+   "embreve": 39.2,
+   "cta": 40.49,
+   "pisca": 41.944
+  }
+ },
+ "piscadas": [
+  1.933,
+  5.212,
+  10.896,
+  13.846,
+  16.459,
+  20.198,
+  24.518,
+  29.503,
+  31.677,
+  34.52,
+  37.413,
+  41.884
+ ],
+ "piscada_dur": 0.16
+}

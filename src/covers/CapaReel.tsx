@@ -1,7 +1,8 @@
 import React from "react";
 import { Cruz, Hamburguer, PizzaInteira } from "../o-que-voces-querem/OQueVocesQuerem";
 import { AbsoluteFill, Img, staticFile } from "remotion";
-import { Cartinha } from "../que-tipo-de-cliente/Cartas";
+import { Carimbo, Marca } from "../mito-ou-verdade/Serie";
+import { Cartinha, Estrela } from "../que-tipo-de-cliente/Cartas";
 import { C, FONT, W } from "../config/theme";
 import { Sunburst } from "../components/Decor";
 import { StarShape, Twinkles } from "../components/Particles";
@@ -19,7 +20,7 @@ import { Pertim } from "../personagem/Pertim";
 // Tudo dentro do recorte 3:4 da grade: y 300–1620, x 110–970. Os dados de cada capa ficam em src/covers/capasReels.ts.
 
 export type CapaReelProps = {
-  id: string; selo: string; numero?: number; icone: "balao" | "pin" | "megafone";
+  id: string; selo: string; numero?: number; icone: "balao" | "pin" | "megafone" | "estrela";
   ilustracao: Ilustracao; titulo: string[]; fundo: "creme" | "pessego"; cor: "coral" | "verde" | "amarelo";
   layout?: { titulo: Wrapped; fonte: string };
   aviso?: string;   // um aviso discreto embaixo (ex.: "Lojas e valores ilustrativos", nas capas com telas do app)
@@ -27,9 +28,10 @@ export type CapaReelProps = {
   tamanhoMax?: number;   // o maior tamanho do título (px): para o título caber com folga na faixa segura
   compacta?: boolean;   // tudo entre y 250 e y 1420: aparece inteiro no recorte da grade pelo MEIO (y 240–1680) e pelo TOPO (y 0–1440); assina embaixo
   ateY?: number;    // nenhum brilho abaixo desta altura (ex.: 1500: o rodapé fica livre para o contador da grade)
+  acento?: Record<string, string>;   // a cor de uma palavra do título sem marcador (ex.: { "verdade?": verde })
   margem?: number;  // a margem lateral do título e dos brilhos (padrão 110; 135 = a regra das capas que valem na grade E na aba Reels)
 };
-type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro" | "pediram" | "tres" | "cartas";
+type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro" | "pediram" | "tres" | "cartas" | "carimbo";
 
 const SAFE = { x0: 110, x1: 970, y0: 300, y1: 1620 };
 const SELO_Y = 372;                                     // centro do selo
@@ -53,7 +55,7 @@ const COR = {
 
 // ---------------------------------------------------------------- selo (estilo do chip): texto + número grande opcional
 const IconeSelo: React.FC<{ tipo: CapaReelProps["icone"]; s: number }> = ({ tipo, s }) => (
-  <svg width={s} height={s} viewBox="0 0 24 24">
+  tipo === "estrela" ? <Estrela s={s} /> : <svg width={s} height={s} viewBox="0 0 24 24">
     {tipo === "balao" && (<><path d="M4 4 H20 Q22 4 22 6 V15 Q22 17 20 17 H11 L6 21 L7 17 H4 Q2 17 2 15 V6 Q2 4 4 4 Z" fill={C.amarelo} /><path d="M10 8.5 Q10 6.6 12 6.6 Q14 6.6 14 8.4 Q14 9.8 12.2 10.4 V11.6" stroke={C.coral} strokeWidth="1.8" strokeLinecap="round" fill="none" /><circle cx="12.2" cy="14" r="1.1" fill={C.coral} /></>)}
     {tipo === "pin" && (<><path d="M12 22 C12 22 4 14 4 9 A8 8 0 0 1 20 9 C20 14 12 22 12 22 Z" fill={C.amarelo} /><circle cx="12" cy="9" r="3.2" fill={C.coral} /></>)}
     {tipo === "megafone" && (<><path d="M3 9 H7 L17 4 V20 L7 15 H3 Z" fill={C.amarelo} /><path d="M19.5 9 Q21.5 12 19.5 15" stroke={C.amarelo} strokeWidth="2" strokeLinecap="round" fill="none" /></>)}
@@ -533,11 +535,37 @@ const Cartas: React.FC = () => {
   );
 };
 
-const ILUSTRACOES: Record<Ilustracao, React.FC> = { mesa: Mesa, "nao-e-app": NaoEApp, entrega: Entrega, vaga: Vaga, fome: Fome, dentro: Dentro, cesta: Cesta, entregador: Entregador, acompanha: Acompanha, primeiro: Primeiro, pediram: Pediram, tres: Tres, cartas: Cartas };
+// 14 · Mito ou verdade?: o Pertim batendo o carimbo VERDADE, com a marca MITO já carimbada ao lado
+const CarimboCapa: React.FC = () => {
+  const alt = 440, k = alt / 270, px = 604 - 120 * k, py = 592 - alt, cx = 264, hc = 380;
+  return (
+    <>
+      <Svg abs><ellipse cx="378" cy="588" rx="350" ry="13" fill="#000" opacity="0.09" /></Svg>
+      <div style={{ position: "absolute", left: 252, top: 106, transform: "translate(-50%, -50%) rotate(-8deg)" }}><Marca tipo="mito" s={98} /></div>
+      <Svg abs>{[[4, 470, -16, 460], [2, 524, -18, 527], [12, 580, -12, 598], [96, 612, 84, 640], [204, 616, 202, 648], [312, 616, 318, 648], [424, 612, 440, 638]].map(([x1, y1, x2, y2], i) => <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke={i % 2 ? C.amarelo : C.verde} strokeWidth="13" strokeLinecap="round" />)}</Svg>
+      <div style={{ position: "absolute", left: px, top: py, width: 240 * k, height: alt }}>
+        {(["pernas", "corpo", "capacete", "viseira", "olhos", "boca"] as const).map((l) => <div key={l} style={{ position: "absolute", inset: 0 }}><Pertim v={1} pose="parado" expr="sorrindo" layer={l} altura={alt} rig={{ olhar: [0, 0], centro: true }} /></div>)}
+      </div>
+      <div style={{ position: "absolute", left: cx - (hc * 368) / 560, top: 590 - hc }}><Carimbo tipo="verdade" h={hc} /></div>
+      {/* os braços: um no carimbo, o outro para o alto */}
+      <svg viewBox="0 18 240 270" width={240 * k} height={alt} style={{ position: "absolute", left: px, top: py, overflow: "visible" }}>
+        <path d="M60 170 Q18 150 -36 108" stroke="#F08A00" strokeWidth="11" strokeLinecap="round" fill="none" />
+        <g transform="translate(-46 98) rotate(118)"><circle r="12.5" fill={C.coral} /><circle cx="-9" cy="-1" r="5.4" fill={C.coral} /><path d="M8,-8 A12,12 0 0 1 -5,11.4 A15,15 0 0 0 8,-8 Z" fill="#E7431C" /><rect x="-9" y="-18" width="18" height="8" rx="4" fill={C.creme} /></g>
+        <path d="M180 168 Q203 146 206 120" stroke="#F08A00" strokeWidth="11" strokeLinecap="round" fill="none" />
+        <g transform="translate(207 110) scale(-1 1) rotate(172)"><circle r="10.5" fill={C.coral} /><circle cx="-8.5" cy="-1" r="4.6" fill={C.coral} /><rect x="-8" y="-15.5" width="16" height="7" rx="3.5" fill={C.creme} /></g>
+      </svg>
+      {[[520, 40, 40, C.amarelo], [716, 70, 44, C.coral], [742, 560, 30, C.amarelo]].map(([x, y, sz, c], i) => (
+        <div key={i} style={{ position: "absolute", left: (x as number) - (sz as number) / 2, top: (y as number) - (sz as number) / 2 }}><StarShape size={sz as number} color={c as string} /></div>
+      ))}
+    </>
+  );
+};
+
+const ILUSTRACOES: Record<Ilustracao, React.FC> = { mesa: Mesa, "nao-e-app": NaoEApp, entrega: Entrega, vaga: Vaga, fome: Fome, dentro: Dentro, cesta: Cesta, entregador: Entregador, acompanha: Acompanha, primeiro: Primeiro, pediram: Pediram, tres: Tres, cartas: Cartas, carimbo: CarimboCapa };
 
 // ---------------------------------------------------------------- a capa
 const TWINK: Array<[number, number]> = [[150, 470], [930, 520], [130, 1120], [950, 1100], [170, 1560], [910, 1570]];
-export const CapaReel: React.FC<CapaReelProps> = ({ id, selo, numero, icone, ilustracao, fundo, cor, layout, aviso, margem, semFundo, compacta, ateY = 9999 }) => {
+export const CapaReel: React.FC<CapaReelProps> = ({ id, selo, numero, icone, ilustracao, fundo, cor, layout, aviso, margem, semFundo, compacta, ateY = 9999, acento }) => {
   if (!layout) throw new Error("CapaReel: layout é medido no calculateMetadata");
   const k = COR[cor];
   const bg = fundo === "pessego"
@@ -558,7 +586,7 @@ export const CapaReel: React.FC<CapaReelProps> = ({ id, selo, numero, icone, ilu
         <Ilu />
       </div>
       <div style={{ position: "absolute", top: tituloCy - th / 2, left: margem ?? SAFE.x0, right: margem ?? 1080 - SAFE.x1 }}>
-        <Text source={layout.fonte} wrapped={t} weight={W.black} />
+        <Text source={layout.fonte} wrapped={t} weight={W.black} accent={acento && ((w) => acento[w])} />
       </div>
       {compacta && !semFundo && (
         <div style={{ position: "absolute", left: 0, right: 0, top: 1490, display: "flex", justifyContent: "center", alignItems: "center", gap: 22 }}>
