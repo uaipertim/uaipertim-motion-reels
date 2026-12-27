@@ -24,9 +24,10 @@ export type CapaReelProps = {
   aviso?: string;   // um aviso discreto embaixo (ex.: "Lojas e valores ilustrativos", nas capas com telas do app)
   semFundo?: boolean;   // só para o QA: sem o fundo (creme, raios e halo), para medir onde está o conteúdo
   tamanhoMax?: number;   // o maior tamanho do título (px): para o título caber com folga na faixa segura
+  compacta?: boolean;   // tudo entre y 250 e y 1420: aparece inteiro no recorte da grade pelo MEIO (y 240–1680) e pelo TOPO (y 0–1440); assina embaixo
   margem?: number;  // a margem lateral do título e dos brilhos (padrão 110; 135 = a regra das capas que valem na grade E na aba Reels)
 };
-type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro" | "pediram";
+type Ilustracao = "mesa" | "nao-e-app" | "entrega" | "vaga" | "fome" | "dentro" | "cesta" | "entregador" | "acompanha" | "primeiro" | "pediram" | "tres";
 
 const SAFE = { x0: 110, x1: 970, y0: 300, y1: 1620 };
 const SELO_Y = 372;                                     // centro do selo
@@ -469,32 +470,81 @@ const Pediram: React.FC = () => {
   );
 };
 
-const ILUSTRACOES: Record<Ilustracao, React.FC> = { mesa: Mesa, "nao-e-app": NaoEApp, entrega: Entrega, vaga: Vaga, fome: Fome, dentro: Dentro, cesta: Cesta, entregador: Entregador, acompanha: Acompanha, primeiro: Primeiro, pediram: Pediram };
+// 12 · Um pedido, três pessoas: o pedido pulando do celular (Ocê) pra loja (A loja) e da loja pro Pertim (O entregador)
+const Etiqueta: React.FC<{ cx: number; txt: string; cor: string; sombra: string }> = ({ cx, txt, cor, sombra }) => (
+  <div style={{ position: "absolute", left: cx - 200, width: 400, top: 524, display: "flex", justifyContent: "center" }}>
+    <div style={{ background: cor, boxShadow: `0 6px 0 ${sombra}`, borderRadius: 999, padding: "13px 26px", fontFamily: FONT, fontWeight: W.black, fontSize: 36, lineHeight: 1, color: "#fff", whiteSpace: "nowrap" }}>{txt}</div>
+  </div>
+);
+const Tres: React.FC = () => {
+  const alt = 400, wP = (280 * alt) / 284;
+  return (
+    <>
+      <Svg abs>
+        <ellipse cx="378" cy="500" rx="378" ry="14" fill="#000" opacity="0.08" />
+        {/* o caminho do pedido: dois pulos */}
+        <path d="M96 128 C130 40 230 30 282 118" stroke={C.coral} strokeWidth="9" strokeDasharray="22 17" strokeLinecap="round" fill="none" />
+        <path d="M262 104 L286 126 L298 95" stroke={C.coral} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <path d="M352 118 C396 14 500 0 560 66" stroke={C.verde} strokeWidth="9" strokeDasharray="22 17" strokeLinecap="round" fill="none" />
+        <path d="M537 60 L565 72 L569 41" stroke={C.verde} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+        <Brilho x={30} y={70} s={36} c={C.coral} /><Brilho x={716} y={60} s={40} /><Brilho x={318} y={24} s={28} />
+      </Svg>
+      {/* ocê: o celular com o lanche e o botão */}
+      <svg width={190} height={360} viewBox="0 0 190 360" style={{ position: "absolute", left: 0, top: 142, overflow: "visible", transform: "rotate(-4deg)", transformOrigin: "50% 100%" }}>
+        <rect width="190" height="356" rx="34" fill={C.tinta} /><rect x="11" y="11" width="168" height="334" rx="25" fill={C.papel} />
+        <circle cx="95" cy="26" r="6" fill={C.tinta} />
+        <rect x="24" y="46" width="142" height="126" rx="20" fill="#FFE2B0" />
+        <rect x="26" y="190" width="118" height="16" rx="8" fill={C.tinta} opacity="0.75" /><rect x="26" y="218" width="84" height="13" rx="6.5" fill={C.cremeDeep} />
+        <rect x="22" y="258" width="146" height="62" rx="20" fill={C.coralDark} /><rect x="22" y="252" width="146" height="62" rx="20" fill={C.coral} />
+        <text x="95" y="294" textAnchor="middle" fontFamily={FONT} fontWeight={900} fontSize="30" fill="#fff">Pedir</text>
+      </svg>
+      <div style={{ position: "absolute", left: 40, top: 192, transform: "rotate(-4deg)" }}><BurgerIcon size={106} /></div>
+      {/* a loja */}
+      <div style={{ position: "absolute", left: 200, top: 500 - 262 * 1.28 }}><ShopChar kind="lanchonete" width={262} mood="happy" look={[0.1, 0.1]} lit={1} awning={0.4} /></div>
+      {/* o entregador: o Pertim com a sacola */}
+      <div style={{ position: "absolute", left: 606 - wP / 2, top: 506 - alt, width: wP, height: alt }}>
+        <Pertim v={1} pose="sacola" expr="alegre" altura={alt} rig={{ olhar: [0, 0], centro: true }} />
+      </div>
+      <Etiqueta cx={95} txt="Ocê" cor={C.coral} sombra={C.coralDark} />
+      <Etiqueta cx={331} txt="A loja" cor={C.amareloDark} sombra="#B87412" />
+      <Etiqueta cx={606} txt="O entregador" cor={C.verde} sombra={C.verdeDark} />
+    </>
+  );
+};
+
+const ILUSTRACOES: Record<Ilustracao, React.FC> = { mesa: Mesa, "nao-e-app": NaoEApp, entrega: Entrega, vaga: Vaga, fome: Fome, dentro: Dentro, cesta: Cesta, entregador: Entregador, acompanha: Acompanha, primeiro: Primeiro, pediram: Pediram, tres: Tres };
 
 // ---------------------------------------------------------------- a capa
 const TWINK: Array<[number, number]> = [[150, 470], [930, 520], [130, 1120], [950, 1100], [170, 1560], [910, 1570]];
-export const CapaReel: React.FC<CapaReelProps> = ({ id, selo, numero, icone, ilustracao, fundo, cor, layout, aviso, margem, semFundo }) => {
+export const CapaReel: React.FC<CapaReelProps> = ({ id, selo, numero, icone, ilustracao, fundo, cor, layout, aviso, margem, semFundo, compacta }) => {
   if (!layout) throw new Error("CapaReel: layout é medido no calculateMetadata");
   const k = COR[cor];
   const bg = fundo === "pessego"
     ? "radial-gradient(circle at 50% 38%, #FFF1E2 0%, #FBE3CC 55%, #F3CDAC 100%)"
     : `radial-gradient(circle at 50% 38%, #FFF8EE 0%, ${C.creme} 55%, #F1E3D0 100%)`;
   const Ilu = ILUSTRACOES[ilustracao];
+  const seloY = compacta ? 318 : SELO_Y, iluY = compacta ? 408 : ILU.y, tituloCy = compacta ? 1256 : TITULO.cy;
   const t = layout.titulo, th = t.lines.length * t.size * 1.12;
   return (
     <AbsoluteFill style={{ background: semFundo ? undefined : bg, overflow: "hidden" }}>
-      {!semFundo && <Sunburst frame={0} cx={540} cy={ILU.y + ILU.h / 2} color={k.raio} opacity={0.12} />}
+      {!semFundo && <Sunburst frame={0} cx={540} cy={iluY + ILU.h / 2} color={k.raio} opacity={0.12} />}
       <Twinkles frame={14} seed={`capa-reel-${id}`} points={margem ? TWINK.map(([x, y]) => [Math.min(1080 - margem - 20, Math.max(margem + 20, x)), y] as [number, number]) : TWINK} size={34} />
-      {!semFundo && <div style={{ position: "absolute", left: 540 - 400, top: ILU.y + ILU.h / 2 - 400, width: 800, height: 800, borderRadius: "50%", background: `radial-gradient(circle, ${k.halo}66 0%, ${k.halo}00 68%)` }} />}
-      <div style={{ position: "absolute", top: SELO_Y - 60, left: 0, right: 0, height: 120, display: "flex", justifyContent: "center", alignItems: "center" }}>
+      {!semFundo && <div style={{ position: "absolute", left: 540 - 400, top: iluY + ILU.h / 2 - 400, width: 800, height: 800, borderRadius: "50%", background: `radial-gradient(circle, ${k.halo}66 0%, ${k.halo}00 68%)` }} />}
+      <div style={{ position: "absolute", top: seloY - 60, left: 0, right: 0, height: 120, display: "flex", justifyContent: "center", alignItems: "center" }}>
         <Selo texto={selo} numero={numero} icone={icone} />
       </div>
-      <div style={{ position: "absolute", left: ILU.x, top: ILU.y, width: ILU.w, height: ILU.h }}>
+      <div style={{ position: "absolute", left: ILU.x, top: iluY, width: ILU.w, height: ILU.h }}>
         <Ilu />
       </div>
-      <div style={{ position: "absolute", top: TITULO.cy - th / 2, left: margem ?? SAFE.x0, right: margem ?? 1080 - SAFE.x1 }}>
+      <div style={{ position: "absolute", top: tituloCy - th / 2, left: margem ?? SAFE.x0, right: margem ?? 1080 - SAFE.x1 }}>
         <Text source={layout.fonte} wrapped={t} weight={W.black} />
       </div>
+      {compacta && !semFundo && (
+        <div style={{ position: "absolute", left: 0, right: 0, top: 1490, display: "flex", justifyContent: "center", alignItems: "center", gap: 22 }}>
+          <Img src={staticFile("img/uaipertim_logo.png")} style={{ width: 120, height: 120 }} />
+          <span style={{ fontFamily: FONT, fontWeight: W.extraBold, fontSize: 50, color: C.tinta }}>@uaipertim</span>
+        </div>
+      )}
       {aviso && (
         <div style={{ position: "absolute", left: 0, right: 0, top: 1568, display: "flex", justifyContent: "center" }}>
           <div style={{ fontFamily: FONT, fontWeight: W.extraBold, fontSize: 24, lineHeight: "32px", color: C.tinta, opacity: 0.6, background: "rgba(255,249,241,0.85)", borderRadius: 999, padding: "4px 18px", whiteSpace: "nowrap" }}>{aviso}</div>
