@@ -1,0 +1,964 @@
+{
+ "episodio": "que-tipo-de-cliente",
+ "titulo": "Que tipo de cliente ocê é?",
+ "marca": "@uaipertim",
+ "legenda": true,
+ "duracao": 44.5,
+ "tr": 0.0,
+ "grade": {
+  "bpm": 120.0,
+  "batida_s": 0.5
+ },
+ "ap_entra": 0.34,
+ "ap_leitura": 1.5,
+ "previa": false,
+ "capitulos": [
+  {
+   "n": 0,
+   "rotulo": "CENA 1 · gancho",
+   "tom": "creme",
+   "titulo": [
+    "",
+    ""
+   ],
+   "risca_titulo": null,
+   "diagrama": {
+    "tipo": "gancho"
+   },
+   "t0": 0.0,
+   "t1": 2.0,
+   "voz_t0": 0.1,
+   "voz_t1": 1.567,
+   "palavras": [
+    {
+     "w": "Que",
+     "n": "que",
+     "i0": 0,
+     "t0": 0.1,
+     "t1": 0.206
+    },
+    {
+     "w": "tipo",
+     "n": "tipo",
+     "i0": 4,
+     "t0": 0.206,
+     "t1": 0.506
+    },
+    {
+     "w": "de",
+     "n": "de",
+     "i0": 9,
+     "t0": 0.506,
+     "t1": 0.666
+    },
+    {
+     "w": "cliente",
+     "n": "cliente",
+     "i0": 12,
+     "t0": 0.666,
+     "t1": 1.246
+    },
+    {
+     "w": "ocê",
+     "n": "oce",
+     "i0": 20,
+     "t0": 1.246,
+     "t1": 1.386
+    },
+    {
+     "w": "é?",
+     "n": "e",
+     "i0": 24,
+     "t0": 1.386,
+     "t1": 1.567
+    }
+   ],
+   "frases": [
+    {
+     "texto": "Que tipo de cliente ocê é?",
+     "apoio": null,
+     "t0": 0.1,
+     "t1": 1.567
+    }
+   ],
+   "apoios": [],
+   "seed": 0
+  },
+  {
+   "n": 1,
+   "rotulo": "CENA 2 · o ansioso",
+   "tom": "pessego",
+   "titulo": [
+    "",
+    ""
+   ],
+   "risca_titulo": null,
+   "diagrama": {
+    "tipo": "ansioso"
+   },
+   "t0": 2.0,
+   "t1": 11.5,
+   "voz_t0": 2.3,
+   "voz_t1": 11.014,
+   "palavras": [
+    {
+     "w": "O",
+     "n": "o",
+     "i0": 0,
+     "t0": 2.3,
+     "t1": 2.441
+    },
+    {
+     "w": "ansioso!",
+     "n": "ansioso",
+     "i0": 2,
+     "t0": 2.441,
+     "t1": 3.232
+    },
+    {
+     "w": "Pergunta",
+     "n": "pergunta",
+     "i0": 11,
+     "t0": 3.564,
+     "t1": 3.921
+    },
+    {
+     "w": "\"já",
+     "n": "ja",
+     "i0": 20,
+     "t0": 4.201,
+     "t1": 4.421
+    },
+    {
+     "w": "saiu?\"",
+     "n": "saiu",
+     "i0": 24,
+     "t0": 4.421,
+     "t1": 4.728
+    },
+    {
+     "w": "de",
+     "n": "de",
+     "i0": 31,
+     "t0": 4.881,
+     "t1": 5.241
+    },
+    {
+     "w": "cinco",
+     "n": "cinco",
+     "i0": 34,
+     "t0": 5.241,
+     "t1": 5.661
+    },
+    {
+     "w": "em",
+     "n": "em",
+     "i0": 40,
+     "t0": 5.661,
+     "t1": 5.801
+    },
+    {
+     "w": "cinco",
+     "n": "cinco",
+     "i0": 43,
+     "t0": 5.801,
+     "t1": 6.101
+    },
+    {
+     "w": "minutos.",
+     "n": "minutos",
+     "i0": 49,
+     "t0": 6.101,
+     "t1": 6.715
+    },
+    {
+     "w": "No",
+     "n": "no",
+     "i0": 58,
+     "t0": 7.036,
+     "t1": 7.161
+    },
+    {
+     "w": "UaiPertim,",
+     "n": "uaipertim",
+     "i0": 61,
+     "t0": 7.161,
+     "t1": 7.787
+    },
+    {
+     "w": "ocê",
+     "n": "oce",
+     "i0": 73,
+     "t0": 8.021,
+     "t1": 8.221
+    },
+    {
+     "w": "acompanha",
+     "n": "acompanha",
+     "i0": 77,
+     "t0": 8.221,
+     "t1": 8.721
+    },
+    {
+     "w": "o",
+     "n": "o",
+     "i0": 87,
+     "t0": 8.721,
+     "t1": 8.781
+    },
+    {
+     "w": "pedido,",
+     "n": "pedido",
+     "i0": 89,
+     "t0": 8.781,
+     "t1": 9.254
+    },
+    {
+     "w": "status",
+     "n": "status",
+     "i0": 97,
+     "t0": 9.539,
+     "t1": 10.081
+    },
+    {
+     "w": "por",
+     "n": "por",
+     "i0": 104,
+     "t0": 10.081,
+     "t1": 10.361
+    },
+    {
+     "w": "status.",
+     "n": "status",
+     "i0": 108,
+     "t0": 10.361,
+     "t1": 11.014
+    }
+   ],
+   "frases": [
+    {
+     "texto": "O ansioso! Pergunta \"já saiu?\" de cinco em cinco minutos. No UaiPertim, ocê acompanha o pedido, status por status.",
+     "apoio": null,
+     "t0": 2.3,
+     "t1": 11.014
+    }
+   ],
+   "apoios": [],
+   "seed": 0
+  },
+  {
+   "n": 2,
+   "rotulo": "CENA 3 · o curioso",
+   "tom": "amarelo",
+   "titulo": [
+    "",
+    ""
+   ],
+   "risca_titulo": null,
+   "diagrama": {
+    "tipo": "curioso"
+   },
+   "t0": 11.5,
+   "t1": 18.5,
+   "voz_t0": 11.8,
+   "voz_t1": 17.783,
+   "palavras": [
+    {
+     "w": "O",
+     "n": "o",
+     "i0": 0,
+     "t0": 11.8,
+     "t1": 11.924
+    },
+    {
+     "w": "curioso!",
+     "n": "curioso",
+     "i0": 2,
+     "t0": 11.924,
+     "t1": 12.624
+    },
+    {
+     "w": "Quer",
+     "n": "quer",
+     "i0": 11,
+     "t0": 12.724,
+     "t1": 12.869
+    },
+    {
+     "w": "testar",
+     "n": "testar",
+     "i0": 16,
+     "t0": 13.103,
+     "t1": 13.624
+    },
+    {
+     "w": "tudo",
+     "n": "tudo",
+     "i0": 23,
+     "t0": 13.624,
+     "t1": 14.064
+    },
+    {
+     "w": "na",
+     "n": "na",
+     "i0": 28,
+     "t0": 14.064,
+     "t1": 14.244
+    },
+    {
+     "w": "cidade.",
+     "n": "cidade",
+     "i0": 31,
+     "t0": 14.244,
+     "t1": 14.725
+    },
+    {
+     "w": "Cardápio,",
+     "n": "cardapio",
+     "i0": 39,
+     "t0": 15.1,
+     "t1": 15.69
+    },
+    {
+     "w": "fotos",
+     "n": "fotos",
+     "i0": 49,
+     "t0": 15.964,
+     "t1": 16.244
+    },
+    {
+     "w": "e",
+     "n": "e",
+     "i0": 55,
+     "t0": 16.244,
+     "t1": 16.424
+    },
+    {
+     "w": "preços",
+     "n": "precos",
+     "i0": 57,
+     "t0": 16.424,
+     "t1": 16.824
+    },
+    {
+     "w": "num",
+     "n": "num",
+     "i0": 64,
+     "t0": 16.824,
+     "t1": 17.104
+    },
+    {
+     "w": "lugar",
+     "n": "lugar",
+     "i0": 68,
+     "t0": 17.104,
+     "t1": 17.504
+    },
+    {
+     "w": "só.",
+     "n": "so",
+     "i0": 74,
+     "t0": 17.504,
+     "t1": 17.783
+    }
+   ],
+   "frases": [
+    {
+     "texto": "O curioso! Quer testar tudo na cidade. Cardápio, fotos e preços num lugar só.",
+     "apoio": null,
+     "t0": 11.8,
+     "t1": 17.783
+    }
+   ],
+   "apoios": [],
+   "seed": 0
+  },
+  {
+   "n": 3,
+   "rotulo": "CENA 4 · o caçador de pontos",
+   "tom": "verde",
+   "titulo": [
+    "",
+    ""
+   ],
+   "risca_titulo": null,
+   "diagrama": {
+    "tipo": "cacador"
+   },
+   "t0": 18.5,
+   "t1": 26.5,
+   "voz_t0": 18.8,
+   "voz_t1": 25.894,
+   "palavras": [
+    {
+     "w": "O",
+     "n": "o",
+     "i0": 0,
+     "t0": 18.8,
+     "t1": 18.899
+    },
+    {
+     "w": "caçador",
+     "n": "cacador",
+     "i0": 2,
+     "t0": 18.899,
+     "t1": 19.659
+    },
+    {
+     "w": "de",
+     "n": "de",
+     "i0": 10,
+     "t0": 19.659,
+     "t1": 19.819
+    },
+    {
+     "w": "pontos!",
+     "n": "pontos",
+     "i0": 13,
+     "t0": 19.819,
+     "t1": 20.385
+    },
+    {
+     "w": "Não",
+     "n": "nao",
+     "i0": 21,
+     "t0": 20.479,
+     "t1": 20.879
+    },
+    {
+     "w": "perde",
+     "n": "perde",
+     "i0": 25,
+     "t0": 20.879,
+     "t1": 21.339
+    },
+    {
+     "w": "uma",
+     "n": "uma",
+     "i0": 31,
+     "t0": 21.339,
+     "t1": 21.799
+    },
+    {
+     "w": "promoção.",
+     "n": "promocao",
+     "i0": 35,
+     "t0": 21.799,
+     "t1": 22.409
+    },
+    {
+     "w": "Cada",
+     "n": "cada",
+     "i0": 45,
+     "t0": 22.698,
+     "t1": 22.899
+    },
+    {
+     "w": "pedido",
+     "n": "pedido",
+     "i0": 50,
+     "t0": 22.899,
+     "t1": 23.399
+    },
+    {
+     "w": "rende",
+     "n": "rende",
+     "i0": 57,
+     "t0": 23.399,
+     "t1": 23.799
+    },
+    {
+     "w": "pontos,",
+     "n": "pontos",
+     "i0": 63,
+     "t0": 23.799,
+     "t1": 24.073
+    },
+    {
+     "w": "e",
+     "n": "e",
+     "i0": 71,
+     "t0": 24.119,
+     "t1": 24.559
+    },
+    {
+     "w": "os",
+     "n": "os",
+     "i0": 73,
+     "t0": 24.559,
+     "t1": 24.719
+    },
+    {
+     "w": "pontos",
+     "n": "pontos",
+     "i0": 76,
+     "t0": 24.719,
+     "t1": 25.079
+    },
+    {
+     "w": "viram",
+     "n": "viram",
+     "i0": 83,
+     "t0": 25.079,
+     "t1": 25.499
+    },
+    {
+     "w": "cupom.",
+     "n": "cupom",
+     "i0": 89,
+     "t0": 25.499,
+     "t1": 25.894
+    }
+   ],
+   "frases": [
+    {
+     "texto": "O caçador de pontos! Não perde uma promoção. Cada pedido rende pontos, e os pontos viram cupom.",
+     "apoio": null,
+     "t0": 18.8,
+     "t1": 25.894
+    }
+   ],
+   "apoios": [],
+   "seed": 0
+  },
+  {
+   "n": 4,
+   "rotulo": "CENA 5 · o apressado",
+   "tom": "creme",
+   "titulo": [
+    "",
+    ""
+   ],
+   "risca_titulo": null,
+   "diagrama": {
+    "tipo": "apressado"
+   },
+   "t0": 26.5,
+   "t1": 32.0,
+   "voz_t0": 26.8,
+   "voz_t1": 31.429,
+   "palavras": [
+    {
+     "w": "O",
+     "n": "o",
+     "i0": 0,
+     "t0": 26.8,
+     "t1": 26.937
+    },
+    {
+     "w": "apressado!",
+     "n": "apressado",
+     "i0": 2,
+     "t0": 26.937,
+     "t1": 27.878
+    },
+    {
+     "w": "Pede",
+     "n": "pede",
+     "i0": 13,
+     "t0": 28.3,
+     "t1": 28.517
+    },
+    {
+     "w": "pelo",
+     "n": "pelo",
+     "i0": 18,
+     "t0": 28.517,
+     "t1": 28.737
+    },
+    {
+     "w": "app",
+     "n": "app",
+     "i0": 23,
+     "t0": 28.737,
+     "t1": 29.057
+    },
+    {
+     "w": "e",
+     "n": "e",
+     "i0": 27,
+     "t0": 29.057,
+     "t1": 29.297
+    },
+    {
+     "w": "busca",
+     "n": "busca",
+     "i0": 29,
+     "t0": 29.297,
+     "t1": 29.697
+    },
+    {
+     "w": "no",
+     "n": "no",
+     "i0": 35,
+     "t0": 29.697,
+     "t1": 29.817
+    },
+    {
+     "w": "balcão,",
+     "n": "balcao",
+     "i0": 38,
+     "t0": 29.817,
+     "t1": 30.177
+    },
+    {
+     "w": "no",
+     "n": "no",
+     "i0": 46,
+     "t0": 30.237,
+     "t1": 30.397
+    },
+    {
+     "w": "caminho",
+     "n": "caminho",
+     "i0": 49,
+     "t0": 30.397,
+     "t1": 30.877
+    },
+    {
+     "w": "de",
+     "n": "de",
+     "i0": 57,
+     "t0": 30.877,
+     "t1": 31.037
+    },
+    {
+     "w": "casa.",
+     "n": "casa",
+     "i0": 60,
+     "t0": 31.037,
+     "t1": 31.429
+    }
+   ],
+   "frases": [
+    {
+     "texto": "O apressado! Pede pelo app e busca no balcão, no caminho de casa.",
+     "apoio": null,
+     "t0": 26.8,
+     "t1": 31.429
+    }
+   ],
+   "apoios": [],
+   "seed": 0
+  },
+  {
+   "n": 5,
+   "rotulo": "CENA 6 · o indeciso",
+   "tom": "pessego",
+   "titulo": [
+    "",
+    ""
+   ],
+   "risca_titulo": null,
+   "diagrama": {
+    "tipo": "indeciso"
+   },
+   "t0": 32.0,
+   "t1": 40.0,
+   "voz_t0": 32.3,
+   "voz_t1": 39.345,
+   "palavras": [
+    {
+     "w": "O",
+     "n": "o",
+     "i0": 0,
+     "t0": 32.3,
+     "t1": 32.442
+    },
+    {
+     "w": "indeciso!",
+     "n": "indeciso",
+     "i0": 2,
+     "t0": 32.442,
+     "t1": 33.366
+    },
+    {
+     "w": "Fica",
+     "n": "fica",
+     "i0": 12,
+     "t0": 33.482,
+     "t1": 34.042
+    },
+    {
+     "w": "meia",
+     "n": "meia",
+     "i0": 17,
+     "t0": 34.042,
+     "t1": 34.582
+    },
+    {
+     "w": "hora",
+     "n": "hora",
+     "i0": 22,
+     "t0": 34.582,
+     "t1": 34.842
+    },
+    {
+     "w": "escolhendo",
+     "n": "escolhendo",
+     "i0": 27,
+     "t0": 34.842,
+     "t1": 35.302
+    },
+    {
+     "w": "como",
+     "n": "como",
+     "i0": 38,
+     "t0": 35.302,
+     "t1": 35.642
+    },
+    {
+     "w": "pagar.",
+     "n": "pagar",
+     "i0": 43,
+     "t0": 35.642,
+     "t1": 36.1
+    },
+    {
+     "w": "Pix",
+     "n": "pix",
+     "i0": 50,
+     "t0": 36.541,
+     "t1": 36.802
+    },
+    {
+     "w": "ou",
+     "n": "ou",
+     "i0": 54,
+     "t0": 36.802,
+     "t1": 37.202
+    },
+    {
+     "w": "cartão",
+     "n": "cartao",
+     "i0": 57,
+     "t0": 37.202,
+     "t1": 37.642
+    },
+    {
+     "w": "pelo",
+     "n": "pelo",
+     "i0": 64,
+     "t0": 37.642,
+     "t1": 37.862
+    },
+    {
+     "w": "app,",
+     "n": "app",
+     "i0": 69,
+     "t0": 37.862,
+     "t1": 38.132
+    },
+    {
+     "w": "ou",
+     "n": "ou",
+     "i0": 74,
+     "t0": 38.402,
+     "t1": 38.682
+    },
+    {
+     "w": "na",
+     "n": "na",
+     "i0": 77,
+     "t0": 38.682,
+     "t1": 38.842
+    },
+    {
+     "w": "entrega.",
+     "n": "entrega",
+     "i0": 80,
+     "t0": 38.842,
+     "t1": 39.345
+    }
+   ],
+   "frases": [
+    {
+     "texto": "O indeciso! Fica meia hora escolhendo como pagar. Pix ou cartão pelo app, ou na entrega.",
+     "apoio": null,
+     "t0": 32.3,
+     "t1": 39.345
+    }
+   ],
+   "apoios": [],
+   "seed": 0
+  },
+  {
+   "n": 6,
+   "rotulo": "FECHO",
+   "tom": "amarelo",
+   "titulo": [
+    "",
+    ""
+   ],
+   "risca_titulo": null,
+   "diagrama": {
+    "tipo": "fecho",
+    "logo": {
+     "em": "Comenta"
+    }
+   },
+   "t0": 40.0,
+   "t1": 44.5,
+   "voz_t0": 40.4,
+   "voz_t1": 43.207,
+   "palavras": [
+    {
+     "w": "Comenta",
+     "n": "comenta",
+     "i0": 0,
+     "t0": 40.4,
+     "t1": 40.787
+    },
+    {
+     "w": "qual",
+     "n": "qual",
+     "i0": 8,
+     "t0": 40.787,
+     "t1": 41.187
+    },
+    {
+     "w": "é",
+     "n": "e",
+     "i0": 13,
+     "t0": 41.187,
+     "t1": 41.347
+    },
+    {
+     "w": "ocê",
+     "n": "oce",
+     "i0": 15,
+     "t0": 41.347,
+     "t1": 41.667
+    },
+    {
+     "w": "e",
+     "n": "e",
+     "i0": 19,
+     "t0": 41.667,
+     "t1": 42.027
+    },
+    {
+     "w": "marca",
+     "n": "marca",
+     "i0": 21,
+     "t0": 42.027,
+     "t1": 42.487
+    },
+    {
+     "w": "aquele",
+     "n": "aquele",
+     "i0": 27,
+     "t0": 42.487,
+     "t1": 42.747
+    },
+    {
+     "w": "amigo!",
+     "n": "amigo",
+     "i0": 34,
+     "t0": 42.747,
+     "t1": 43.207
+    }
+   ],
+   "frases": [
+    {
+     "texto": "Comenta qual é ocê e marca aquele amigo!",
+     "apoio": null,
+     "t0": 40.4,
+     "t1": 43.207
+    }
+   ],
+   "apoios": [],
+   "seed": 0
+  }
+ ],
+ "colocacao": [
+  {
+   "cap": 0,
+   "arquivo": "voz/cap-00.wav",
+   "de_s": 0.0,
+   "ate_s": 1.8024,
+   "no_video_s": 0.026,
+   "amostras": 86518,
+   "fade_ms": [
+    8,
+    60
+   ]
+  },
+  {
+   "cap": 1,
+   "arquivo": "voz/cap-01.wav",
+   "de_s": 0.0,
+   "ate_s": 8.9861,
+   "no_video_s": 2.241,
+   "amostras": 431334,
+   "fade_ms": [
+    8,
+    60
+   ]
+  },
+  {
+   "cap": 2,
+   "arquivo": "voz/cap-02.wav",
+   "de_s": 0.0,
+   "ate_s": 6.2694,
+   "no_video_s": 11.744,
+   "amostras": 300931,
+   "fade_ms": [
+    8,
+    60
+   ]
+  },
+  {
+   "cap": 3,
+   "arquivo": "voz/cap-03.wav",
+   "de_s": 0.0,
+   "ate_s": 7.3927,
+   "no_video_s": 18.739,
+   "amostras": 354848,
+   "fade_ms": [
+    8,
+    60
+   ]
+  },
+  {
+   "cap": 4,
+   "arquivo": "voz/cap-04.wav",
+   "de_s": 0.0,
+   "ate_s": 4.911,
+   "no_video_s": 26.737,
+   "amostras": 235729,
+   "fade_ms": [
+    8,
+    60
+   ]
+  },
+  {
+   "cap": 5,
+   "arquivo": "voz/cap-05.wav",
+   "de_s": 0.0,
+   "ate_s": 7.3143,
+   "no_video_s": 32.242,
+   "amostras": 351086,
+   "fade_ms": [
+    8,
+    60
+   ]
+  },
+  {
+   "cap": 6,
+   "arquivo": "voz/cap-06.wav",
+   "de_s": 0.013,
+   "ate_s": 3.1608,
+   "no_video_s": 40.32,
+   "amostras": 151096,
+   "fade_ms": [
+    8,
+    60
+   ]
+  }
+ ],
+ "mapa": {
+  "ok": true,
+  "falhas": []
+ }
+}

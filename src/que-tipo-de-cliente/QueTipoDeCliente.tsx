@@ -96,7 +96,7 @@ const ITENS: Array<[string, string, React.ReactNode, string]> = [
   ["Pão", "R$ 6", <BreadIcon key="b" size={122} />, "#FFE9C4"], ["Açaí", "R$ 15", <Acai key="a" s={116} />, "#E9DCEF"],
 ];
 const ArteCurioso: React.FC<{ t: number }> = ({ t }) => {
-  const w = 238, passo = w + 20, desl = ((t - T[2]) * 74) % (passo * ITENS.length);
+  const w = 262, passo = w + 20, desl = ((t - T[2]) * 74) % (passo * ITENS.length);
   const lx = AW / 2 - 70 + 210 * Math.sin(t * 1.15), ly = 22 + 14 * Math.sin(t * 2.3);
   return (
     <>
@@ -126,8 +126,8 @@ const Cupom: React.FC<{ w: number; mini?: boolean }> = ({ w, mini }) => {
       {[-r, w - r].map((x) => <div key={x} style={abs(x, h / 2 - r, { width: 2 * r, height: 2 * r, borderRadius: "50%", background: "#F7EBDA" })} />)}
       {mini ? <span style={{ fontFamily: FONT, fontWeight: W.black, fontSize: w * 0.42, lineHeight: 1, color: "#fff" }}>%</span> : (
         <>
-          <span style={{ fontFamily: FONT, fontWeight: W.black, fontSize: 62, lineHeight: 1.05, letterSpacing: -1, color: "#fff" }}>CUPOM</span>
-          <span style={{ fontFamily: FONT, fontWeight: W.extraBold, fontSize: 32, lineHeight: 1.15, color: "#FFE9B8" }}>de desconto</span>
+          <span style={{ fontFamily: FONT, fontWeight: W.black, fontSize: 50, lineHeight: 1.1, letterSpacing: -0.5, color: "#fff" }}>CUPOM</span>
+          <span style={{ fontFamily: FONT, fontWeight: W.extraBold, fontSize: 29, lineHeight: 1.2, color: "#FFE9B8" }}>de desconto</span>
         </>
       )}
     </div>
@@ -141,7 +141,7 @@ const ArteCacador: React.FC<{ t: number }> = ({ t }) => {
     const u = (t - t0 - i * per) / 1.5;
     if (u > 1 && u < 1.2) pulso = Math.sin(Math.PI * (u - 1) / 0.2);
     if (u <= 0 || u >= 1) continue;
-    const x = mistura(150, 556, u), y = 190 - 150 * Math.sin(Math.PI * u) - 30 * u, g = 180 * inOut(entre(u, 0.3, 0.7));
+    const x = mistura(150, 556, u), y = 196 - 122 * Math.sin(Math.PI * u) - 24 * u, g = 180 * inOut(entre(u, 0.3, 0.7));
     out.push(<div key={i} style={abs(x - 55, y - 45, { width: 110, height: 90, display: "flex", alignItems: "center", justifyContent: "center", transform: `perspective(700px) rotateY(${g > 90 ? g - 180 : g}deg) scale(${u > 0.86 ? 1 - (u - 0.86) * 4 : 1})` })}>{g > 90 ? <Cupom w={112} mini /> : <PaoDeQueijo s={108} />}</div>);
   }
   const forte = 1 + 0.12 * Math.sin(Math.PI * entre(t, EV.cacador.cupom, EV.cacador.cupom + 0.6));
@@ -264,7 +264,7 @@ const Gancho: React.FC<{ t: number }> = ({ t }) => {
 
 // ================================================================ as reações do Pertim
 const ORBITA: Array<["pix" | "cartao" | "entrega", string]> = [["pix", "Pix"], ["cartao", "Cartão"], ["entrega", "Na entrega"]];
-const angulo = (i: number, t: number) => (i * 2 * Math.PI) / 3 + (t - T[5]) * 1.05 + 0.94;
+const angulo = (i: number, t: number) => (i * 2 * Math.PI) / 3 + (t - T[5]) * 1.05 + 0.04;
 const Orbita: React.FC<{ t: number; frente: boolean }> = ({ t, frente }) => {
   if (t < T[5] || t > T[6]) return null;
   const E = EV.indeciso, sai = entre(t, T[6] - 0.3, T[6]);
@@ -305,7 +305,7 @@ const Fecho: React.FC<{ t: number }> = ({ t }) => {
   if (t < T[6] - 0.1) return null;
   const E = EV.fecho, F = L.fecho, cw = 176, ch = 250;
   const eLogo = interpolate(t, [E.logo.entra, E.logo.parada], [0, 1], clamp), kLogo = eLogo >= 1 ? 1 : outBack(eLogo / 0.85, 1.9);
-  const eb = mola(t, E.embreve, 0.32, 2), ct = mola(t, E.cta, 0.35, 2.2);
+  const eb = mola(t, E.embreve, 0.32, 2), ct = mola(t, E.cta, 0.35, 0.7);
   const pos = (i: number) => {
     const d = i - 2, k = outBack(entre(t, T[6] - 0.05 + 0.05 * Math.abs(d), T[6] + 0.45 + 0.05 * Math.abs(d)), 1.3), onda = Math.max(0, Math.sin(t * 3.4 - i * 0.7));
     return { d, k, x: F.leque.cx + d * 158 * k, y: F.leque.cy + 11 * d * d * k - 10 * onda };

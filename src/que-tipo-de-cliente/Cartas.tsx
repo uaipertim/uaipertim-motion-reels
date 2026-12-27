@@ -19,7 +19,7 @@ export type Carta = { tipo: Tipo; cor: CorCarta; nome: string; curto: string; ta
 export const CARTAS: Carta[] = [
   { tipo: "ansioso", cor: "coral", nome: "O ANSIOSO", curto: "Ansioso", tam: 100, mania: "Pergunta “já saiu?” de cinco em cinco minutos", poder: "Acompanha o pedido em\ntempo real, status por status", tamPoder: 49 },
   { tipo: "curioso", cor: "verde", nome: "O CURIOSO", curto: "Curioso", tam: 100, mania: "Quer testar tudo que tem na cidade", poder: "Cardápio, fotos e preços de\nvárias lojas num lugar só", tamPoder: 50 },
-  { tipo: "cacador", cor: "amarelo", nome: "O CAÇADOR DE PONTOS", curto: "Caçador", tam: 61, mania: "Não perde uma promoção", poder: "Cada pedido concluído rende\nPão de Queijo Points, e os pontos\nviram cupom de desconto", tamPoder: 41 },
+  { tipo: "cacador", cor: "amarelo", nome: "O CAÇADOR DE PONTOS", curto: "Caçador", tam: 55, mania: "Não perde uma promoção", poder: "Cada pedido concluído rende\nPão de Queijo Points, e os pontos\nviram cupom de desconto", tamPoder: 41 },
   { tipo: "apressado", cor: "coral", nome: "O APRESSADO", curto: "Apressado", tam: 98, mania: "Passa na loja no caminho de casa", poder: "Pede pelo app\ne busca no balcão", tamPoder: 58 },
   { tipo: "indeciso", cor: "verde", nome: "O INDECISO", curto: "Indeciso", tam: 100, mania: "Fica meia hora escolhendo como pagar", poder: "Pix ou cartão pelo app,\nou na entrega", tamPoder: 57 },
 ];

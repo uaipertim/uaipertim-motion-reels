@@ -9,6 +9,7 @@ Lê reels/<id>/voz-manual/cap-NN.mp3 (um arquivo por capítulo do roteiro, o tex
 uma tomada em reels/<id>/tomadas/cap-NN/<L>-manual.{wav,mp3,json}, no mesmo formato das tomadas da API (o .json com o
 alinhamento por caractere do texto enviado, já com a pronúncia do roteiro). Depois:
 
+    python3 scripts/alinha_voz_manual.py <id> --tempos reels/<id>/voz-manual/whisper.json       (os tempos do Whisper, mais certos)
     python3 scripts/tomadas.py <id> <cap> --medir         (a medição: a pergunta, os "pertím"…)
     python3 scripts/tomadas.py <id> <cap> --usar W        (a tomada vira a fala do capítulo)
 
@@ -36,6 +37,8 @@ EP = sys.argv[1]
 LETRA = sys.argv[sys.argv.index('--letra') + 1] if '--letra' in sys.argv else 'W'
 # uma tomada avulsa: --arquivo <mp3> --cap N (com --letra A/B/…): grava só tomadas/cap-NN/<L>-manual.*
 ARQ = sys.argv[sys.argv.index('--arquivo') + 1] if '--arquivo' in sys.argv else None
+# --tempos <json>: os tempos do Whisper local ({"0": [[palavra, t0, t1], …]}) no lugar do DTW, encaixados nos silêncios do áudio
+TEMPOS = json.load(open(sys.argv[sys.argv.index('--tempos') + 1])) if '--tempos' in sys.argv else None
 SO_CAP = int(sys.argv[sys.argv.index('--cap') + 1]) if '--cap' in sys.argv else None
 sys.argv = ['voz.py', EP]
 sys.path.insert(0, os.path.join(REPO, 'reels', 'explica-so', 'scripts'))
@@ -108,6 +111,38 @@ def alinha(texto_api, x):
     return out, (a, b), env
 
 
+def pelo_whisper(texto_api, x, tw):
+    """[(palavra, t0, t1)] com os tempos do Whisper. Ele escreve do jeito dele ("você" por "ocê", "5" por "cinco"): vale a ORDEM das
+    palavras; "o C" (ocê) junta em uma. Onde há silêncio (≥ 0,20 s abaixo: menos que isso é a oclusão de um "t" ou "c" de −38 dB) entre duas palavras, uma termina onde ele
+    começa e a outra começa onde ele acaba (o Whisper costuma esticar a palavra por cima da pausa)."""
+    y = x.astype(np.float32) / 32768
+    env = np.sqrt(np.convolve(y ** 2, np.ones(int(0.01 * SR)) / int(0.01 * SR), 'same'))
+    on = env > env.max() * 10 ** (-38 / 20)
+    ix = np.nonzero(on)[0]
+    a, b = ix[0] / SR, ix[-1] / SR
+    tw = [list(w) for w in tw]
+    i = 0
+    while i < len(tw) - 1:
+        if tw[i][0].lower() == 'o' and tw[i + 1][0] == 'C':
+            tw[i] = ['ocê', tw[i][1], tw[i + 1][2]]
+            del tw[i + 1]
+        i += 1
+    pal = re.findall(r'\S+', texto_api)
+    assert len(pal) == len(tw), f'{len(pal)} palavras no roteiro × {len(tw)} no áudio: {pal} × {[w[0] for w in tw]}'
+    ws = [[p, w[1], w[2]] for p, w in zip(pal, tw)]
+    d = np.diff(np.concatenate([[1], on.astype(int), [1]]))
+    sil = [(p / SR, q / SR) for p, q in zip(np.nonzero(d == -1)[0], np.nonzero(d == 1)[0]) if (q - p) / SR >= 0.2 and p / SR > a and q / SR < b]
+    for p, q in sil:
+        m = (p + q) / 2
+        k = min(range(1, len(ws)), key=lambda k: abs(ws[k][1] - m) if ws[k - 1][1] < p and ws[k][2] > q else 9)
+        ws[k - 1][2], ws[k][1] = p, q
+    ws[0][1], ws[-1][2] = a, b
+    for k in range(1, len(ws)):
+        ws[k][1] = max(ws[k][1], ws[k - 1][1] + 0.05)
+        ws[k - 1][2] = min(max(ws[k - 1][2], ws[k - 1][1] + 0.05), ws[k][1])
+    return ws, (a, b), env
+
+
 def caracteres(texto_api, ws):
     chars, t0s, t1s = list(texto_api), [0.0] * len(texto_api), [0.0] * len(texto_api)
     pos = [m for m in re.finditer(r'\S+', texto_api)]
@@ -132,7 +167,7 @@ for n, c in enumerate(caps):
     texto = voz.texto_cap(c)
     api = voz.pron(c, texto)
     x = decodifica(mp3)
-    ws, (a, b), env = alinha(api, x)
+    ws, (a, b), env = pelo_whisper(api, x, TEMPOS[str(n)]) if TEMPOS else alinha(api, x)
     # a conferência: palavras com ≥ 70 ms e as pausas de pontuação em trecho de pouca energia
     curtas = [w for w, p, q in ws if q - p < 0.07]
     pausas = []
@@ -149,7 +184,7 @@ for n, c in enumerate(caps):
     J = {'letra': LETRA, 'cap': n, 'texto': texto, 'texto_api': api, 'seed': 0, 'perfil': voz.PERFIL, 'modelo': voz.MODEL,
          'origem': f'gerada à mão no site do ElevenLabs (Victor Pinho, Eleven v4, MP3 44,1 kHz 128 kbps): {os.path.relpath(mp3, REPO)}',
          'contexto': None, 'formato': 'mp3_44100_128 (site)', 'sha1_audio': hashlib.sha1(x.tobytes()).hexdigest(), 'quando': time.strftime('%Y-%m-%d %H:%M'),
-         'alinhamento': {**al, 'metodo': 'forçado local: eSpeak NG pt-br + DTW de MFCC (scripts/alinha_voz_manual.py)',
+         'alinhamento': {**al, 'metodo': 'Whisper local (turbo), encaixado nos silêncios (scripts/alinha_voz_manual.py --tempos)' if TEMPOS else 'forçado local: eSpeak NG pt-br + DTW de MFCC (scripts/alinha_voz_manual.py)',
                          'conferencia': {'palavras_curtas': curtas, 'pausas_da_pontuacao_db': pausas, 'voz_s': [round(a, 3), round(b, 3)]}}}
     json.dump(J, open(base + '.json', 'w'), ensure_ascii=False)
     print(f'cap {key}: {len(x) / SR:.2f} s · voz {a:.2f}–{b:.2f} s · pausas {pausas} dB · curtas {curtas}')

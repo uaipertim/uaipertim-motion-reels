@@ -220,12 +220,16 @@ cena = {'duracao': DUR, 'fps': FPS, 'quadros': NQ, 'batida': BT, 'bpm': LN['grad
 json.dump(cena, open(os.path.join(SAIDA, 'cena.json'), 'w'), ensure_ascii=False, indent=1)
 
 # ---------------------------------------------------------------- os efeitos sonoros (para a etapa da voz)
-cues = [{'t': 0.0, 'type': 'pop', 'f': 520}, {'t': 0.3, 'type': 'shine'}]
-for k, t0 in zip(TIPOS[1:6], T[1:6]):
-    cues += [{'t': t0, 'type': 'whoosh'}, {'t': r3(t0 + 0.3), 'type': 'page'}, {'t': r3(t0 + 0.7), 'type': 'shine'}, {'t': ev[k]['poder'], 'type': 'pop', 'f': 640}]
-cues += [{'t': ev['cacador']['cupom'], 'type': 'coin'}, {'t': ev['apressado']['balcao'], 'type': 'check'}] + [{'t': ev['indeciso'][k], 'type': 'light', 'i': i} for i, k in enumerate(('pix', 'cartao', 'entrega'))]
-F = ev['fecho']
-cues += [{'t': T[6], 'type': 'whoosh'}, {'t': F['logo']['entra'], 'type': 'logo'}, {'t': F['embreve'], 'type': 'pop', 'f': 700}, {'t': F['cta'], 'type': 'msg'}, {'t': F['pisca'], 'type': 'shine'}]
+# cada carta entra com um som diferente (nada de repetir o mesmo na virada), e o superpoder também; as saídas são mudas
+q = lambda t, ty, **k: {'t': r3(max(0, t)), 'type': ty, **k}
+A, Cr, Cc, Ap, In, F = (ev[k] for k in ('ansioso', 'curioso', 'cacador', 'apressado', 'indeciso', 'fecho'))
+cues = [q(0, 'pop', f=520), q(0.35, 'shine'),
+        q(T[1] - 0.05, 'page'), q(T[1] + 0.7, 'shine'), q(A['baloes'], 'msg', i=0), q(A['baloes'] + 0.45, 'msg', i=1), q(A['poder'], 'pop', f=640),      # papel virando
+        q(T[2] - 0.15, 'slide'), q(Cr['poder'], 'light', i=1),                                                                                      # deslizando
+        q(T[3] - 0.2, 'drop'), q(T[3] + 0.3, 'clink'), q(Cc['poder'], 'light', i=3), q(Cc['cupom'], 'coin'),                                         # moeda caindo
+        q(T[4] - 0.25, 'title'), q(T[4] + 0.2, 'slot', i=0), q(Ap['poder'], 'pop', f=800), q(Ap['balcao'], 'check'),                                # vento e batida seca
+        q(T[5] - 0.2, 'grow', d=0.45), q(T[5] + 0.3, 'question'), q(T[5] + 0.75, 'chip'), q(In['pix'], 'tick'), q(In['cartao'], 'tick'), q(In['entrega'], 'chip'),  # subindo… e a dúvida
+        q(T[6], 'dots', d=0.36), q(F['logo']['entra'], 'logo'), q(F['cta'], 'msg', i=2), q(F['pisca'], 'shine')]
 cues.sort(key=lambda x: x['t'])
 json.dump({'duration': DUR, 'cues': cues}, open(os.path.join(AUD, 'previa' if PREVIA else '', 'cues.json'), 'w'), ensure_ascii=False, indent=1)
 

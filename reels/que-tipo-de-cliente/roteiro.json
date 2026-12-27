@@ -16,7 +16,7 @@
   4.0,
   8.0
  ],
- "_doc": "Reel 'Que tipo de cliente ocê é?' (@uaipertim): 5 cartas colecionáveis, cada uma com um tipo de cliente, a mania dele e o superpoder que o UaiPertim dá. Falas fechadas pelo cliente. A voz será gerada à mão (voz-manual/cap-NN.mp3); até lá os tempos são ESTIMADOS (linha.py --previa).",
+ "_doc": "Reel 'Que tipo de cliente ocê é?' (@uaipertim): 5 cartas colecionáveis, cada uma com um tipo de cliente, a mania dele e o superpoder que o UaiPertim dá. Falas fechadas pelo cliente. A voz foi gerada à mão no site do ElevenLabs (voz-manual/cap-00…06.mp3, Victor Pinho); o tempo de cada palavra vem do Whisper local (scripts/alinha_voz_manual.py --tempos).",
  "_doc_pronuncia": "'UaiPertim' vai para a voz como 'Uai pertím'; na tela e na legenda, a grafia oficial.",
  "pronuncia": {
   "UaiPertim": "Uai pertím",
@@ -177,7 +177,7 @@
    ],
    "batidas": 8,
    "inicio": 0.4,
-   "segura": 0.6,
+   "segura": 1.0,
    "fala": [
     {
      "texto": "Comenta qual é ocê e marca aquele amigo!",

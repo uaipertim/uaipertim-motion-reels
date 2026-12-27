@@ -1,0 +1,65 @@
+{
+ "episodio": "que-tipo-de-cliente",
+ "cap": 0,
+ "texto": "Que tipo de cliente ocê é?",
+ "voz": "Victor Pinho",
+ "perfil": "narracao",
+ "modelo": "eleven_v4",
+ "tomadas": [
+  {
+   "tomada": "W",
+   "arquivo": "W-manual.mp3",
+   "seed": 0,
+   "texto_api": "Que tipo de cliente ocê é?",
+   "conferencia": "ok",
+   "ritmo_letras_s": 13.6,
+   "maior_pausa_s": 0.0,
+   "sobra_no_fim_s": 0.26,
+   "fala_s": 1.47,
+   "pergunta": {
+    "subida_tonica": {
+     "palavra_antes": "ocê",
+     "f0_antes_hz": 144,
+     "pico_hz": 145,
+     "t_pico_s": 1.41,
+     "st": 0.1
+    },
+    "ultima_vogal": {
+     "f0_inicio_hz": 131,
+     "f0_fim_hz": 99,
+     "st": -4.9,
+     "quadros_com_voz": 13
+    },
+    "palavra": "é?",
+    "de_s": 1.36,
+    "ate_s": 1.716,
+    "f0_inicio_hz": 126,
+    "f0_min_hz": 73,
+    "t_min_s": 1.6,
+    "f0_fim_hz": 102,
+    "subida_st": 5.8,
+    "fim_vs_inicio_st": -3.7,
+    "sobe": false,
+    "contorno_hz": [
+     0,
+     0,
+     141,
+     131,
+     122,
+     0,
+     107,
+     105,
+     100,
+     0,
+     0,
+     73,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
- "duracao": 41.0,
+ "duracao": 44.5,
  "fps": 30,
- "quadros": 1230,
+ "quadros": 1335,
  "batida": 0.5,
  "bpm": 120.0,
  "cenas": [
@@ -11,117 +11,117 @@
    "t0": 0.0,
    "t1": 2.0,
    "voz_t0": 0.1,
-   "voz_t1": 1.679,
+   "voz_t1": 1.567,
    "texto": "Que tipo de cliente ocê é?"
   },
   {
    "n": 1,
    "tipo": "ansioso",
    "t0": 2.0,
-   "t1": 11.0,
+   "t1": 11.5,
    "voz_t0": 2.3,
-   "voz_t1": 10.496,
+   "voz_t1": 11.014,
    "texto": "O ansioso! Pergunta \"já saiu?\" de cinco em cinco minutos. No UaiPertim, ocê acompanha o pedido, status por status."
   },
   {
    "n": 2,
    "tipo": "curioso",
-   "t0": 11.0,
-   "t1": 17.5,
-   "voz_t0": 11.3,
-   "voz_t1": 16.776,
+   "t0": 11.5,
+   "t1": 18.5,
+   "voz_t0": 11.8,
+   "voz_t1": 17.783,
    "texto": "O curioso! Quer testar tudo na cidade. Cardápio, fotos e preços num lugar só."
   },
   {
    "n": 3,
    "tipo": "cacador",
-   "t0": 17.5,
-   "t1": 25.0,
-   "voz_t0": 17.8,
-   "voz_t1": 24.437,
+   "t0": 18.5,
+   "t1": 26.5,
+   "voz_t0": 18.8,
+   "voz_t1": 25.894,
    "texto": "O caçador de pontos! Não perde uma promoção. Cada pedido rende pontos, e os pontos viram cupom."
   },
   {
    "n": 4,
    "tipo": "apressado",
-   "t0": 25.0,
-   "t1": 30.0,
-   "voz_t0": 25.3,
-   "voz_t1": 29.711,
+   "t0": 26.5,
+   "t1": 32.0,
+   "voz_t0": 26.8,
+   "voz_t1": 31.429,
    "texto": "O apressado! Pede pelo app e busca no balcão, no caminho de casa."
   },
   {
    "n": 5,
    "tipo": "indeciso",
-   "t0": 30.0,
-   "t1": 37.0,
-   "voz_t0": 30.3,
-   "voz_t1": 36.479,
+   "t0": 32.0,
+   "t1": 40.0,
+   "voz_t0": 32.3,
+   "voz_t1": 39.345,
    "texto": "O indeciso! Fica meia hora escolhendo como pagar. Pix ou cartão pelo app, ou na entrega."
   },
   {
    "n": 6,
    "tipo": "fecho",
-   "t0": 37.0,
-   "t1": 41.0,
-   "voz_t0": 37.4,
-   "voz_t1": 39.896,
+   "t0": 40.0,
+   "t1": 44.5,
+   "voz_t0": 40.4,
+   "voz_t1": 43.207,
    "texto": "Comenta qual é ocê e marca aquele amigo!"
   }
  ],
  "eventos": {
   "gancho": {
-   "cliente": 0.803
+   "cliente": 0.636
   },
   "ansioso": {
-   "mania": 3.221,
-   "baloes": 3.823,
-   "poder": 6.834
+   "mania": 3.534,
+   "baloes": 4.171,
+   "poder": 7.131
   },
   "curioso": {
-   "mania": 12.221,
-   "poder": 14.263
+   "mania": 12.694,
+   "poder": 15.07
   },
   "cacador": {
-   "mania": 19.353,
-   "poder": 21.15,
-   "cupom": 23.663
+   "mania": 20.449,
+   "poder": 22.668,
+   "cupom": 25.049
   },
   "apressado": {
-   "mania": 25.694,
-   "poder": 26.364,
-   "balcao": 27.901
+   "mania": 27.528,
+   "poder": 28.27,
+   "balcao": 29.787
   },
   "indeciso": {
-   "mania": 31.293,
-   "poder": 34.007,
-   "pix": 34.007,
-   "cartao": 34.424,
-   "entrega": 35.949
+   "mania": 33.452,
+   "poder": 36.511,
+   "pix": 36.511,
+   "cartao": 37.172,
+   "entrega": 38.812
   },
   "fecho": {
    "logo": {
-    "entra": 37.35,
-    "parada": 37.95
+    "entra": 40.35,
+    "parada": 40.95
    },
-   "embreve": 37.8,
-   "cta": 38.15,
-   "pisca": 40.096
+   "embreve": 40.8,
+   "cta": 41.15,
+   "pisca": 43.407
   }
  },
  "piscadas": [
   0.9,
-  4.446,
-  7.096,
-  10.612,
-  13.892,
-  17.365,
-  20.918,
-  24.703,
-  29.81,
-  33.787,
-  36.047,
-  38.517
+  4.846,
+  7.529,
+  11.112,
+  14.659,
+  18.132,
+  22.985,
+  27.969,
+  31.543,
+  36.187,
+  38.913,
+  41.551
  ],
  "piscada_dur": 0.16
 }

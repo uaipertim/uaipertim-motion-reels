@@ -1,0 +1,40 @@
+{
+ "episodio": "que-tipo-de-cliente",
+ "cap": 1,
+ "texto": "O ansioso! Pergunta \"já saiu?\" de cinco em cinco minutos. No UaiPertim, ocê acompanha o pedido, status por status.",
+ "voz": "Victor Pinho",
+ "perfil": "narracao",
+ "modelo": "eleven_v4",
+ "tomadas": [
+  {
+   "tomada": "W",
+   "arquivo": "W-manual.mp3",
+   "seed": 0,
+   "texto_api": "O ansioso! Pergunta \"já saiu?\" de cinco em cinco minutos. No Uai pertím, ocê acompanha o pedido, status por status.",
+   "conferencia": "ok",
+   "ritmo_letras_s": 10.1,
+   "maior_pausa_s": 0.33,
+   "sobra_no_fim_s": 0.21,
+   "fala_s": 8.71,
+   "pertim": [
+    {
+     "grafia": "Uai pertím",
+     "F1_PER_max_hz": 3578,
+     "E_aberto": true,
+     "vogal_PER": {
+      "dur": 0.035,
+      "f0": null
+     },
+     "vogal_TIM": {
+      "dur": 0.034,
+      "f0": 197
+     },
+     "forca": "PER",
+     "F2_meio": 2547,
+     "F2_fim": 2572,
+     "fim": "in? (F2 alto)"
+    }
+   ]
+  }
+ ]
+}
