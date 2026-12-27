@@ -61,15 +61,17 @@ if (modo === "video") {
   await renderStill({ composition: c2, serveUrl, frame: 0, output: path.join(OUT, "revisao", "capa-sem-fundo.png"), inputProps, imageFormat: "png", puppeteerInstance: browser, browserExecutable });
   execFileSync("python3", ["reels/que-tipo-de-cliente/scripts/simula_grade.py"], { stdio: "inherit" });
 } else if (modo === "cenas") {
-  // uma imagem de cada cena (1080×1920): output/cenas/cena-N-<tipo>.png; os instantes em CENAS
-  const CENAS = [["1-gancho", 2.2333], ["2-ansioso", 11.95], ["3-curioso", 20.5], ["4-cacador", 30.4], ["5-apressado", 38.15], ["6-indeciso", 47.05], ["7-fecho", 51.87]];
+  // uma imagem de cada cena (1080×1920): output/cenas/cena-N-<tipo>.png; os instantes saem dos dados
+  // o fim da fala de cada cena (a frase toda na carta), antes de a carta sair
+  const cena = JSON.parse(fs.readFileSync("reels/que-tipo-de-cliente/dados/cena.json", "utf8"));
+  const CENAS = cena.cenas.map((c, i) => [`${i + 1}-${c.tipo}`, i === 6 ? c.voz_t1 + 0.28 : Math.min(c.voz_t1 + 0.1, c.t1 - (i ? 0.36 : 0.27))]);
   const composition = await comp({});
   fs.mkdirSync(path.join(OUT, "cenas"), { recursive: true });
   await Promise.all(CENAS.map(([n, s]) => renderStill({ composition, serveUrl, frame: Math.round(s * composition.fps), output: path.join(OUT, "cenas", `cena-${n}.png`), puppeteerInstance: browser, browserExecutable })));
   console.log("ok output/cenas/");
 } else if (modo === "virada") {
   // a prévia sem som da virada de uma carta (o Ansioso saindo do leque): virada [de] [até]
-  const [de = 1.7, ate = 5.6] = resto.map(Number);
+  const [de = 1.2, ate = 5.1] = resto.map(Number);
   const composition = await comp({});
   await renderMedia({ composition, serveUrl, codec: "h264", crf: 17, pixelFormat: "yuv420p", imageFormat: "png", muted: true, frameRange: [Math.round(de * composition.fps), Math.round(ate * composition.fps)],
     outputLocation: path.join(OUT, "previa-virada.mp4"), puppeteerInstance: browser, browserExecutable, concurrency: 4 });

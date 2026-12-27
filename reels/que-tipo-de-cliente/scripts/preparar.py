@@ -80,10 +80,10 @@ ev = {
     # 1 · gancho: já no quadro 0, o selo, o título, as 5 cartas viradas e o Pertim curioso
     'gancho': {'cliente': w0(c_g, 'cliente')},
     'ansioso': {'mania': w0(c_an, 'Pergunta'), 'baloes': w0(c_an, 'já'), 'poder': w0(c_an, 'UaiPertim')},
-    'curioso': {'mania': w0(c_cu, 'Quer'), 'poder': w0(c_cu, 'Aqui')},
+    'curioso': {'mania': w0(c_cu, 'Quer'), 'poder': w0(c_cu, 'Cardápio')},
     'cacador': {'mania': w0(c_ca, 'Não'), 'poder': w0(c_ca, 'Cada'), 'cupom': w0(c_ca, 'viram')},
-    'apressado': {'mania': w0(c_ap, 'Passa'), 'poder': w0(c_ap, 'Pede'), 'balcao': w0(c_ap, 'balcão')},
-    'indeciso': {'mania': w0(c_in, 'Fica'), 'poder': w0(c_in, 'Aqui'), 'pix': w0(c_in, 'Pix'), 'cartao': w0(c_in, 'cartão'), 'entrega': w0(c_in, 'entrega')},
+    'apressado': {'mania': r3(palavra(c_ap, 'apressado')['t1'] - 0.35), 'poder': w0(c_ap, 'Pede'), 'balcao': w0(c_ap, 'balcão')},
+    'indeciso': {'mania': w0(c_in, 'Fica'), 'poder': w0(c_in, 'Pix'), 'pix': w0(c_in, 'Pix'), 'cartao': w0(c_in, 'cartão'), 'entrega': w0(c_in, 'entrega')},
 }
 lg = r3(T[6] + 0.35)
 ev['fecho'] = {'logo': {'entra': lg, 'parada': r3(lg + ROT.get('logo_pronta', 0.6))}, 'embreve': r3(lg + 0.45), 'cta': r3(lg + 0.8), 'pisca': r3(c_f['voz_t1'] + 0.2)}

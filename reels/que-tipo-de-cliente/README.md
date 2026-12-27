@@ -1,7 +1,7 @@
 # Reel "Que tipo de cliente ocê é?" (Instagram @uaipertim)
 
 **Estado: só o visual e a capa, aguardando aprovação.** Ainda não há voz nem vídeo final. A voz será gerada à mão (como no "O que
-ocês querem"); até lá, os tempos em `dados/` são ESTIMADOS (`linha.py --previa`: 52,5 s) e serão refeitos com o áudio real.
+ocês querem"); até lá, os tempos em `dados/` são ESTIMADOS (`linha.py --previa`: 41,0 s, com as falas encurtadas em 27/12) e serão refeitos com o áudio real.
 
 O público se reconhece em 5 cartas colecionáveis. Cada carta vira em 3D e mostra um tipo de cliente, a mania dele e o superpoder que
 o UaiPertim dá. 1080×1920, 30 fps. Composição: `src/que-tipo-de-cliente/QueTipoDeCliente.tsx`; as cartas (frente, verso, virada,

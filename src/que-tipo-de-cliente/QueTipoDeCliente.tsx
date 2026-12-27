@@ -264,7 +264,7 @@ const Gancho: React.FC<{ t: number }> = ({ t }) => {
 
 // ================================================================ as reações do Pertim
 const ORBITA: Array<["pix" | "cartao" | "entrega", string]> = [["pix", "Pix"], ["cartao", "Cartão"], ["entrega", "Na entrega"]];
-const angulo = (i: number, t: number) => (i * 2 * Math.PI) / 3 + (t - T[5]) * 1.05 - 0.6;
+const angulo = (i: number, t: number) => (i * 2 * Math.PI) / 3 + (t - T[5]) * 1.05 + 0.94;
 const Orbita: React.FC<{ t: number; frente: boolean }> = ({ t, frente }) => {
   if (t < T[5] || t > T[6]) return null;
   const E = EV.indeciso, sai = entre(t, T[6] - 0.3, T[6]);

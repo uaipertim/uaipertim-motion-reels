@@ -9,8 +9,8 @@
  "grade": true,
  "logo_pronta": 0.6,
  "limites": [
-  35.0,
-  65.0
+  28.0,
+  50.0
  ],
  "limites_fecho": [
   4.0,
@@ -35,7 +35,7 @@
    "segura": 0.25,
    "fala": [
     {
-     "texto": "Ocê sabe que tipo de cliente ocê é?",
+     "texto": "Que tipo de cliente ocê é?",
      "apoio": null
     }
    ],
@@ -58,7 +58,7 @@
    "segura": 0.25,
    "fala": [
     {
-     "texto": "O ansioso! Pergunta \"já saiu?\" de cinco em cinco minutos. No UaiPertim, ocê acompanha o pedido em tempo real, status por status.",
+     "texto": "O ansioso! Pergunta \"já saiu?\" de cinco em cinco minutos. No UaiPertim, ocê acompanha o pedido, status por status.",
      "apoio": null
     }
    ],
@@ -68,8 +68,7 @@
    "chaves": [
     "ansioso!",
     "UaiPertim,",
-    "tempo",
-    "real,"
+    "pedido,"
    ]
   },
   {
@@ -83,7 +82,7 @@
    "segura": 0.25,
    "fala": [
     {
-     "texto": "O curioso! Quer testar tudo que tem na cidade. Aqui tem cardápio, fotos e preços de várias lojas num lugar só.",
+     "texto": "O curioso! Quer testar tudo na cidade. Cardápio, fotos e preços num lugar só.",
      "apoio": null
     }
    ],
@@ -92,7 +91,7 @@
    },
    "chaves": [
     "curioso!",
-    "cardápio,",
+    "Cardápio,",
     "fotos",
     "preços"
    ]
@@ -108,7 +107,7 @@
    "segura": 0.25,
    "fala": [
     {
-     "texto": "O caçador de pontos! Não perde uma promoção. Cada pedido concluído rende Pão de Queijo Points, e os pontos viram cupom de desconto.",
+     "texto": "O caçador de pontos! Não perde uma promoção. Cada pedido rende pontos, e os pontos viram cupom.",
      "apoio": null
     }
    ],
@@ -117,8 +116,8 @@
    },
    "chaves": [
     "caçador",
-    "Points,",
-    "cupom"
+    "rende",
+    "cupom."
    ]
   },
   {
@@ -132,7 +131,7 @@
    "segura": 0.25,
    "fala": [
     {
-     "texto": "O apressado! Passa na loja no caminho de casa. Pede pelo app e busca no balcão, é só escolher retirada.",
+     "texto": "O apressado! Pede pelo app e busca no balcão, no caminho de casa.",
      "apoio": null
     }
    ],
@@ -141,8 +140,8 @@
    },
    "chaves": [
     "apressado!",
-    "balcão,",
-    "retirada."
+    "app",
+    "balcão,"
    ]
   },
   {
@@ -156,7 +155,7 @@
    "segura": 0.25,
    "fala": [
     {
-     "texto": "O indeciso! Fica meia hora escolhendo como pagar. Aqui dá pra pagar no Pix ou no cartão pelo app, ou na entrega.",
+     "texto": "O indeciso! Fica meia hora escolhendo como pagar. Pix ou cartão pelo app, ou na entrega.",
      "apoio": null
     }
    ],
@@ -181,7 +180,7 @@
    "segura": 0.6,
    "fala": [
     {
-     "texto": "Comenta qual desses é ocê e marca aquele amigo que é assim!",
+     "texto": "Comenta qual é ocê e marca aquele amigo!",
      "apoio": null
     }
    ],
@@ -194,7 +193,7 @@
    "chaves": [
     "Comenta",
     "marca",
-    "amigo"
+    "amigo!"
    ]
   }
  ]
